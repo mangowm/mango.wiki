@@ -1,0 +1,745 @@
+- [Config path](#config-path)
+  - [use default config path](#use-default-config-path)
+  - [custom config path](#custom-config-path)
+- [Animation Configuration](#animation-configuration)
+- [Scroller Layout Settings](#scroller-layout-settings)
+- [Master-Stack Layout Settings](#master-stack-layout-settings)
+- [Overview Settings](#overview-settings)
+  - [more detailed explanation](#more-detailed-explanation)
+  - [notice](#notice)
+- [Miscellaneous Settings](#miscellaneous-settings)
+- [Keyboard Settings](#keyboard-settings)
+- [Trackpad Settings](#trackpad-settings)
+- [Mouse Settings](#mouse-settings)
+- [Appearance Settings](#appearance-settings)
+- [Tag Rules](#tag-rules)
+  - [support layout\_name](#support-layout_name)
+- [Window Rules](#window-rules)
+- [Monitor Rules](#monitor-rules)
+- [Env setting](#env-setting)
+- [Exec setting](#exec-setting)
+- [Key Bindings](#key-bindings)
+  - [Available Commands](#available-commands)
+- [Mouse Bindings](#mouse-bindings)
+- [Axis Bindings](#axis-bindings)
+- [Gesture Bindings](#gesture-bindings)
+- [Keyboard layout and IME](#keyboard-layout-and-ime)
+- [Waybar for maomao](#waybar-for-maomao)
+  - [config](#config)
+  - [style.css](#stylecss)
+- [Custom animation](#custom-animation)
+- [More Monitor Settings](#more-monitor-settings)
+- [Screen Scale](#screen-scale)
+- [Scratchpad](#scratchpad)
+  - [sway like scratchpad](#sway-like-scratchpad)
+  - [named scratchpad](#named-scratchpad)
+- [Ipc](#ipc)
+- [Virtual Monitor](#virtual-monitor)
+- [screen record or share(obs or wemeet)](#screen-record-or-shareobs-or-wemeet)
+- [clipboard](#clipboard)
+- [file picker(file selector)](#file-pickerfile-selector)
+- [some config I suggest.](#some-config-i-suggest)
+
+
+
+## Config path
+
+### use default config path
+
+- the default config path is `~/.config/maomao/config.conf`
+
+- the default autostart path is `~/.config/maomao/autostart.sh`
+
+- the fallback config path is in `/etc/maomao/config.conf`, you can find the default config here
+
+```sh
+cp /etc/maomao/config.conf ~/.config/maomao/config.conf
+touch ~/.config/maomao/autostart.sh
+chmod +x ~/.config/maomao/autostart.sh
+```
+
+### custom config path
+you can use `MAOMAOCONFIG` env to set the config-folder-path and the autostart-folder-patch
+like `MAOMAOCONFIG=/home/xxx/maomao`
+
+## Animation Configuration
+
+| Setting | Type | Default | Description |
+|---------|------|---------|-------------|
+| `animations` | integer | 1 | Enable animations (0-disable, 1-enable) |
+| `animation_type_open` | string | slide | Open animation type (zoom, slide) |
+| `animation_type_close` | string | slide | Close animation type (zoom, slide) |
+| `animation_fade_in` | integer | 1 | Enable fade-in effect (0-disable, 1-enable) |
+| `tag_animation_direction` | integer | 1 | Tag animation direction (1-horizontal, 0-vertical) |
+| `zoom_initial_ratio` | float | 0.5 | Initial zoom ratio |
+| `fadein_begin_opacity` | float | 0.5 | Fade-in starting opacity |
+| `fadeout_begin_opacity` | float | 0.8 | Fade-out starting opacity |
+| `animation_duration_move` | integer | 500 | Move animation duration (ms) |
+| `animation_duration_open` | integer | 400 | Open animation duration (ms) |
+| `animation_duration_tag` | integer | 350 | Tag animation duration (ms) |
+| `animation_duration_close` | integer | 800 | Close animation duration (ms) |
+| `animation_curve_open` | string | 0.46,1.0,0.29,1 | Open animation bezier curve |
+| `animation_curve_move` | string | 0.46,1.0,0.29,1 | Move animation bezier curve |
+| `animation_curve_tag` | string | 0.46,1.0,0.29,1 | Tag animation bezier curve |
+| `animation_curve_close` | string | 0.08,0.92,0,1 | Close animation bezier curve |
+
+## Scroller Layout Settings
+
+| Setting | Type | Default | Description |
+|---------|------|---------|-------------|
+| `scroller_structs` | integer | 20 |The width reserved on both sides of the screen when the window size ratio is 1 |
+| `scroller_default_proportion` | float | 0.8 | Default scroller proportion for window width |
+| `scroller_focus_center` | integer | 0 | always make focus window in scroller (0-disable, 1-enable) |
+| `scroller_prefer_center` | integer | 0 | if the last focus window inside the monitor,no make the focus window center, if not , make focus window center (0-disable, 1-enable) |
+| `scroller_default_proportion_single` | float | 1.0 | Default proportion of scroller window when only single window in current tag|
+| `scroller_proportion_preset` | string | 0.5,0.8,1.0 | Preset proportion of scroller window values for switch|
+
+## Master-Stack Layout Settings
+
+| Setting | Type | Default | Description |
+|---------|------|---------|-------------|
+| `new_is_master` | integer | 1 | New window becomes master (0-disable, 1-enable) |
+| `default_mfact` | float | 0.55 | Default master area factor |
+| `default_nmaster` | integer | 1 | Default number of master windows |
+| `smartgaps` | integer | 0 | Enable smart gaps (0-disable, 1-enable) |
+| `default_smfact` | float | 0.5 | only work for spiral/dwindle layout |
+
+
+## Overview Settings
+
+| Setting | Type | Default | Description |
+|---------|------|---------|-------------|
+| `hotarea_size` | integer | 10 | Hot area size in pixels |
+| `enable_hotarea` | integer | 1 | Enable hot areas (0-disable, 1-enable) |
+| `ov_tab_mode` | integer | 0 | Overview tab mode (0-disable, 1-enable) |
+| `overviewgappi` | integer | 5 | Inner gap in overview mode |
+| `overviewgappo` | integer | 30 | Outer gap in overview mode |
+
+### more detailed explanation
+- enable_hotarea: when your cursor enter the bottom left corner of monitor, it will toggle overview.
+- hotarea_size: the size of hotarea, 10x10 default.
+- ov_tab_mode:
+  - it will circle switch focus when you toggle overview.
+  - and will leave ov mode when you release your mod key.
+
+### notice
+
+when you in ov mode, you can use right mouse button to close window, and left mouse button to jump to a window.
+
+
+## Miscellaneous Settings
+
+| Setting | Type | Default | Description |
+|---------|------|---------|-------------|
+| `axis_bind_apply_timeout` | integer | 100 | Detect the intervals of consecutive scroll for axisbind |
+| `focus_on_activate` | integer | 1 | (0 or 1) Focus window when window send activate event (0-disable, 1-enable) |
+| `bypass_surface_visibility` | integer | 0 | (0 or 1) Bypass surface visibility check |
+| `sloppyfocus` | integer | 1 | (0 or 1) Focus follow mouse move |
+| `warpcursor` | integer | 1 | (0 or 1) cursor warping when focus change|
+| `focus_cross_monitor` | integer | 0 | (0 or 1) Focus across monitors |
+| `focus_cross_tag` | integer | 1 |(0 or 1)  Focus across tags |
+| `enable_floating_snap` | integer | 0 |(0 or 1) Enable floating window snap |
+| `snap_distance` | integer | 30 |(0 - 9999) the max distance to trigger  floating window snap |
+| `cursor_size` | integer | 24 |(0 - 9999) set cursor size (need relogin to apply) |
+| `cursor_theme` | string | - | set cursor theme (need relogin to apply) |
+| `no_border_when_single` | interger | 0 | dont render border when the client is single in tag |
+| `cursor_hide_timeout` | interger(sec) | 0 | 0 -9999 (0 meas disable hide cursor)| hide cursor when timeout|
+| `drag_tile_to_tile` |  interger | 0 | (0 or 1) if drag window is a tile window, it will retile when drag end|
+| `single_scratchpad` | interger | 1 | only show one of  named scratchpadn or normal scratchpad |
+
+## Keyboard Settings
+| Setting | Type | Default | Description |
+|---------|------|---------|-------------|
+| `repeat_rate` | integer | 25 | Keyboard repeat rate |
+| `repeat_delay` | integer | 600 | Keyboard repeat delay |
+| `numlockon` | integer | 1 |(0 or 1) Numlock state on startup |
+
+
+## Trackpad Settings
+- notice
+this setting not support hotload , need relogin maomao to apply.
+
+| Setting | Type | Default | Description |
+|---------|------|---------|-------------|
+| `tap_to_click` | integer | 1 | (0 or 1) Enable tap to click |
+| `tap_and_drag` | integer | 1 | (0 or 1) Enable tap and drag |
+| `drag_lock` | integer | 1 | (0 or 1) Enable drag lock |
+| `trackpad_natural_scrolling` | integer | 0 | (0 or 1) Natural scrolling direction |
+| `disable_while_typing` | integer | 1 |(0 or 1)  Disable trackpad while typing |
+| `left_handed` | integer | 0 | (0 or 1) Left-handed mode |
+| `middle_button_emulation` | integer | 0 |(0 or 1)  Middle button emulation |
+| `swipe_min_threshold` | integer | 20 | Minimum swipe threshold |
+
+## Mouse Settings
+`this setting not support hotload , need relogin maomao to apply.`
+
+- accel_profile
+  - 0 : Don't use accel
+  - 1 : No dynamic acceleration. Pointer speed = original input speed × (1 + accel_speed).
+  - 2 : Slow movement leads to less acceleration, while fast movement leads to more acceleration.
+
+| Setting | Type | Default | Description |
+|---------|------|---------|-------------|
+| `mouse_natural_scrolling` | integer | 0 |(0 or 1)  Natural scrolling for mouse |
+| `accel_profile` | integer | 2 |(0 or 1 or 2)  accel mode |
+| `accel_speed` | float | 0.0 |(-1 - 1)  accel speed |
+
+
+## Appearance Settings
+
+| Setting | Type | Default | Description |
+|---------|------|---------|-------------|
+| `gappih` | integer | 5 | Horizontal inner gap |
+| `gappiv` | integer | 5 | Vertical inner gap |
+| `gappoh` | integer | 10 | Horizontal outer gap |
+| `gappov` | integer | 10 | Vertical outer gap |
+| `borderpx` | integer | 4 | Border width |
+| `rootcolor` | hex | 0x201b14ff | Root window color |
+| `bordercolor` | hex | 0x444444ff | Border color |
+| `focuscolor` | hex | 0xad741fff | Focused window border color |
+| `maxmizescreencolor` | hex | 0x89aa61ff | Maximized screen color |
+| `urgentcolor` | hex | 0xad401fff | Urgent window color |
+| `scratchpadcolor` | hex | 0x516c93ff | Scratchpad color |
+| `globalcolor` | hex | 0xb153a7ff | Global window color |
+| `overlaycolor` | hex | 0x14a57cff | Overlay window color |
+
+## Tag Rules
+- you can set all parameter in one line
+
+Format:
+```conf
+tagrule=id:Values,Parameter:Values,Parameter:Values
+```
+
+### support layout_name
+- tile
+- scroller
+- monocle
+- grid
+- dwindle
+- spiral
+- deck
+
+| Parameter | Type | Values | Description |
+|-----------|------|--------|-------------|
+| `id` | integer | 1-9 | Match by tags id |
+| `layout_name` | string | layout_name | set layout |
+| `no_render_border` | integer | 0 or 1 | diable render border |
+
+
+## Window Rules
+
+- you can set all parameter in one line
+- if you both set appid and title, window will match when appid and title both match
+
+Format:
+```conf
+windowrule=Parameter:Values,title:Values
+windowrule=Parameter:Values,Parameter:Values,appid:Values,title:Values
+```
+
+| Parameter | Type | Values | Description |
+|-----------|------|--------|-------------|
+| `appid` | string | Any | Match by application ID, support regex |
+| `title` | string | Any | Match by window title, support regex |
+| `tags` | integer | 1-9 | Assign to specific tag |
+| `isfloating` | integer | 0-1 | Force floating state |
+| `isfullscreen` | integer | 0-1 | Force fullscreen state |
+| `scroller_proportion` | float | 0.1-1.0 | Set scroller proportion |
+| `animation_type_open` | string | zoom,slide,none | Set open animation |
+| `animation_type_close` | string | zoom,slide | Set close animation |
+| `isnoborder` | integer | 0-1 | Remove window border |
+| `monitor` | integer | 0-99999 | Assign to monitor |
+| `offsetx` | integer | -100-100 | X offset from center (%) |
+| `offsety` | integer | -100-100 | Y offset from center (%) |
+| `width` | integer | 0-9999 | Window width |
+| `height` | integer | 0-9999 | Window height |
+| `isterm` | integer | 0-1 | new gui window will replace the isterm window when it is opened by the isterm window  |
+| `noswallow` | integer | 0-1 | the window will not replace the isterm window  |
+| `globalkeybinding` | string | [mod scombination][-][key] | Global keybinding(only work for wayland app) |
+| `isopensilent` | integer | 0-1 | Open without focus |
+| `scratchpad_width` | integer | 1-9999 | Width of window when it is in scratchpad |
+| `scratchpad_height` | integer | 1-9999 | Height of window when it is in scratchpad |
+| `isglobal` | integer | 0-1 | Open as global winodw|
+| `isoverlay` | integer | 0-1 | make it always in top layer|
+| `isunglobal` | integer | 0-1 | Open as global window(only apply to unmanged window) |
+| `isopenscratchpad` | integer | 0,1,2 | 0:disable,1:normarl scratchpad,2:named scratchpad |
+
+
+```conf
+windowrule=width:1000,height:900,appid:yesplaymusic,title:Demons
+windowrule=globalkeybinding:ctrl+alt-o,appid:com.obsproject.Studio
+windowrule=globalkeybinding:ctrl+alt-n,appid:com.obsproject.Studio
+windowrule=isopensilent:1,appid:com.obsproject.Studio
+```
+
+## Monitor Rules
+- notice
+1.this setting not support hotload , need relogin maomao to apply.
+2. if you use xwyalnd, don't set any display to negative coordinates, as this will cause the click event to be abnormal,refer to
+[xwayland issue](https://gitlab.freedesktop.org/xorg/xserver/-/issues/899)
+ 
+
+| Parameter | Format | Example | Description |
+|-----------|--------|---------|-------------|
+| `monitorrule` | name,mfact,nmaster,layout,transform,scale,x,y | eDP-1,0.55,1,tile,0,1,0,0 | Configure monitor properties |
+
+Transform values:
+- 0: No transform
+- 1: 90° counter-clockwise
+- 2: 180° counter-clockwise
+- 3: 270° counter-clockwise
+- 4: 180° vertical flip
+- 5: Flip + 90° counter-clockwise
+- 6: Flip + 180° counter-clockwise
+- 7: Flip + 270° counter-clockwise
+
+- example
+```conf
+monitorrule=eDP-1,0.55,1,tile,0,1,0,0
+monitorrule=HDMI-A-1,0.55,1,tile,0,1,1925,0
+```
+
+## Env setting
+- will reset every time after config reload
+```conf
+env=<ENV NAME>,<ENV VALUE>
+```
+for example:
+```conf
+env=HELLO,word
+```
+
+## Exec setting
+- exec will every time after config reload
+- exec-once will only exec once after maomao startup
+
+```conf
+exec-once=<COMMAND>
+exec=<COMMAND>
+```
+for example:
+```conf
+exec-once=waybar
+exec=bash reloadsometing.sh
+```
+
+## Key Bindings
+
+The key binding format follows this pattern:
+```
+bind=<MODIFIERS>,<KEY>,<COMMAND>,<PARAMETERS>
+```
+- `<MODIFIERS>`: Comma-separated modifier keys (SUPER,CTRL,ALT,SHIFT,NONE),You can combine the keys with `+`, like `SUPER+CTRL+ALT`
+
+- `<KEY>`: The key to bind (keyname from `xev` output)
+- `<COMMAND>`: The action to execute
+- `<PARAMETERS>`: Optional parameters for the command
+
+### Available Commands
+
+| Command | Parameters | Description |
+|---------|------------|-------------|
+| reload_config | - | Reload configuration file |
+| spawn | command | Execute shell command |
+| spawn_on_empty | command,tagnumber | open command on empty tag,if not empty, focus it |
+| quit | - | Quit window manager |
+| killclient | - | Close focused window |
+| focusstack | next/prev | Focus next/prev window in stack |
+| focusdir | left/right/up/down | Focus window in direction |
+| exchange_client | left/right/up/down | Swap window position |
+| toggleglobal | - | Toggle window global state |
+| toggleoverview | - | Toggle overview mode |
+| togglefloating | - | Toggle floating state |
+| toggleoverlay | - | Toggle overlay state |
+| togglemaxmizescreen | - | Toggle maximize state |
+| togglefullscreen | - | Toggle fullscreen state |
+| togglefakefullscreen | - | Toggle fakefullscreen state |
+| minized | - | Minimize window |
+| restore_minized | - | Restore minimized window |
+| toggle_render_border | - | Toggle whether to render border |
+| toggle_scratchpad | - | Toggle scratchpad |
+| toggle_name_scratchpad | (appid,title,width,height,cmd) (a,none,1,1,foot)/(none,b,1,1,foot) | [namescratchpad](https://github.com/DreamMaoMao/maomaowm/pull/66)|
+| set_proportion | float number (0-1) | Set scroller window proportion |
+| switch_proportion_preset | - | Cycle proportion presets of scroller window |
+| incnmaster | +1/-1 | Adjust master window count |
+| setmfact | +/-value (+10)/(-10) | Adjust master area factor |
+| setsmfact | +/-value (+10)/(-10) | Adjust spiral/dwindle factor |
+| zoom | - | Zoom focused window |
+| setlayout | layout_name (scroller) | Set specific layout |
+| switch_layout | - | Cycle through layouts |
+| view | tag_number | View specific tag |
+| tag | tag_number | Move window to tag |
+| toggletag | tag_number (1-9) | Toggle tag on window |
+| toggleview | tag_number (1-9) | Toggle tag view |
+| focusmon | left/right | Focus monitor |
+| tagmon | left/right | Move window to monitor |
+| incgaps | +/-value (+10)/(-10) | Adjust gap size |
+| togglegaps | - | Toggle gaps |
+| smartmovewin | left/right/up/down | Move window by auto distance |
+| smartresizewin | left/right/up/down | Resize window by auto size |
+| movewin | (x,y) (+10,-10)/(10,10) | Move window |
+| resizewin | (width,height) (+10,-10)/(10,10) | Resize window |
+| create_virtual_output | - | create a virutal monitor |
+| destroy_all_virtual_output | - | destroy all virutal monitors|
+| increase_proportion | float number (-1 -> 1)  | change scroller window proportion|
+
+
+
+```conf
+bind=SUPER,r,reload_config
+```
+
+## Mouse Bindings
+
+```
+mousebind=<MODIFIERS>,<BUTTON>,<COMMAND>,<PARAMETERS>
+
+```
+- `<MODIFIERS>`: Comma-separated modifier keys (SUPER,CTRL,ALT,SHIFT,NONE)
+- `<BUTTON>`: Mouse button (btn_left, btn_right, btn_middle)
+- `<COMMAND>`: The action to execute
+- `<PARAMETERS>`: Optional parameters for the command
+
+- Notice
+ if the MODIFIERS is `NONE` , only middle button will apply in general mode.
+and right and left button with `NONE` MODIFIERS  only work in overview mode.
+
+```conf
+mousebind=SUPER,btn_left,moveresize,curmove
+mousebind=SUPER,btn_right,moveresize,curresize
+mousebind=SUPER+CTRL,btn_right,killclient
+mousebind=NONE,btn_middle,togglemaxmizescreen,0
+mousebind=NONE,btn_left,toggleoverview,-1
+mousebind=NONE,btn_right,killclient,0
+```
+
+## Axis Bindings
+
+```
+axisbind=<MODIFIERS>,<AXIS_DIRECTION>,<COMMAND>,<PARAMETERS>
+
+```
+
+- `<MODIFIERS>`: Comma-separated modifier keys
+- `<AXIS_DIRECTION>`: UP/DOWN/LEFT/RIGHT
+- `<COMMAND>`: The action to execute
+- `<PARAMETERS>`: Optional parameters for the command
+
+```conf
+axisbind=SUPER,UP,viewtoleft_have_client
+axisbind=SUPER,DOWN,viewtoright_have_client
+```
+
+## Gesture Bindings
+
+```
+gesturebind=<MODIFIERS>,<DIRECTION>,<FINGERS>,<COMMAND>,<PARAMETERS>
+
+```
+
+- `<MODIFIERS>`: Comma-separated modifier keys
+- `<DIRECTION>`: up/down/left/right
+- `<FINGERS>`: Number of fingers (3,4)
+- `<COMMAND>`: The action to execute
+- `<PARAMETERS>`: Optional parameters for the command
+
+
+```conf
+gesturebind=none,left,3,focusdir,left
+gesturebind=none,right,3,focusdir,right
+gesturebind=none,up,3,focusdir,up
+gesturebind=none,down,3,focusdir,down
+gesturebind=none,left,4,viewtoleft_have_client
+gesturebind=none,right,4,viewtoright_have_client
+gesturebind=none,up,4,toggleoverview
+gesturebind=none,down,4,toggleovervie
+```
+
+## Keyboard layout and IME
+- you can use this env to set default keyboard layout
+```conf
+env=XKB_DEFAULT_LAYOUT,us,ru
+env=XKB_DEFAULT_OPTIONS,grp:lalt_lshift_toggle
+```
+- ime env for fcitx5
+```conf
+env=GTK_IM_MODULE,fcitx
+env=QT_IM_MODULE,fcitx
+env=SDL_IM_MODULE,fcitx
+env=XMODIFIERS,@im=fcitx
+env=GLFW_IM_MODULE,ibus
+```
+
+## Waybar for maomao
+
+- you can also use the dwl moudle in waybar to show tags and window title
+  refer to waybar wiki: [dwl-module](https://github.com/Alexays/Waybar/wiki/Module:-Dwl)
+
+- you can find some config here
+
+[waybar rice for maomao](https://github.com/DreamMaoMao/waybar-config)
+
+### config
+```json
+"modules-left": ["dwl/tags","dwl/window"],
+"dwl/tags": {
+    "num-tags":9,
+},
+
+```
+### style.css
+```css
+#tags {
+  background-color: transparent;
+}
+
+#tags button {
+  background-color: #fff;
+  color: #a585cd;
+}
+
+#tags button:not(.occupied):not(.focused) {
+  font-size: 0;
+  min-width: 0;
+  min-height: 0;
+  margin: -17px;
+  padding: 0;
+  color: transparent;
+  background-color: transparent;
+}
+
+#tags button.occupied {
+  background-color: #fff;
+  color: #cdc885;
+}
+
+#tags button.focused {
+  background-color: rgb(186, 142, 213);
+  color: #fff;
+}
+
+#tags button.urgent {
+  background: rgb(171, 101, 101);
+  color: #fff;
+}
+
+#window {
+  background-color: rgb(237, 196, 147);
+  color: rgb(63, 37, 5);
+}
+
+window#waybar.empty #window {
+  background-color: transparent;
+  color: transparent;
+  border-bottom: none;
+  box-shadow: none;
+  padding-right: 0px;
+  padding-left: 0px;
+  margin-left: 0px;
+  margin-right: 0px;
+}
+```
+
+## Custom animation
+
+```
+animation_curve_open=0.46,1.0,0.29,1.1
+animation_curve_move=0.46,1.0,0.29,1
+animation_curve_tag=0.46,1.0,0.29,1
+animation_curve_close=0.46,1.0,0.29,1
+
+```
+
+You can design your animaition curve in:
+[here, on cssportal.com](https://www.cssportal.com/css-cubic-bezier-generator/),
+
+or you can just choice a curve in:
+[easings.net](https://easings.net).
+
+
+## More Monitor Settings
+
+- you can use `wlr-randr` to set ratio and vertrefresh.
+```bash
+yay -S wlr-randr
+```
+- you can use `wlr-dpms` to toggle monitor off or on.
+```bash
+yay -S wlr-dpms
+```
+
+## Screen Scale
+- if you not use xwayland app, you can just use monitor rule or wlr-randr to set global 
+monitor scale.
+
+- if you using some xwayland app, i don't suggest you to set monitor scale.
+you can set scale like this , suce as 1.4 factor.
+
+Dependencies:
+```bash
+yay -S xorg-xrdb
+```
+In config file.
+```conf
+env=QT_QPA_PLATFORM,wayland
+env=QT_AUTO_SCREEN_SCALE_FACTOR,1
+env=QT_WAYLAND_FORCE_DPI,140
+```
+In autostart.
+```sh
+echo "Xft.dpi: 140" | xrdb -merge
+gsettings set org.gnome.desktop.interface text-scaling-factor 1.4
+```
+
+## Scratchpad
+### sway like scratchpad
+```conf
+# put a window in scratchpad link
+bind=SUPER,i,minized,
+
+# Go through all the bookmarks
+bind=ALT,z,toggle_scratchpad
+
+# move out a window from scratchpad link
+# you can also you togglefloating move out
+bind=SUPER+SHIFT,I,restore_minized
+
+```
+
+### named scratchpad
+You can bind a named scratchpad by fixing the titile or appid of a window. In this way, whether the window is launched in advance or not, as long as you press this shortcut key, it will toggle show or hide.
+
+the application you use needs to have the ability to set an appid or title, such as `kitty-T` or `st -c` to fix the title or appid.
+
+
+```conf
+bind=alt,h,toggle_named_scratchpad,st-yazi,none,1280,800,st -c st-yazi -e yazi
+windowrule=isopenscratchpad:2,width:1280,height:800,appid:st-yazi
+
+```
+
+
+## Ipc
+
+refer to [ipc](https://github.com/DreamMaoMao/mmsg)
+
+## Virtual Monitor
+
+- You can quickly create and destroy a virtual display through ipc
+
+```bash
+mmsg -d create_virtual_output
+mmsg -d destroy_all_virtual_output
+```
+
+- You can set option to the virutal monitor by `wlr-randr`
+```bash
+# show all monitor
+wlr-randr 
+# set virtual monitor
+wlr-randr  --output HEADLESS-1 --pos 1921,0  --scale 1 --custom-mode 1920x1080@60Hz
+```
+
+You can connect to maomao's virtual monitor through some tools, allowing other devices to become your extended monitor.
+sucn as .[sunshine](https://github.com/LizardByte/Sunshine) and [moonlight](https://github.com/moonlight-stream/moonlight-android)
+
+
+## screen record or share(obs or wemeet)
+- 1.you need to install some dependencies
+```bash
+yay -S pipewire pipewire-pulse xdg-desktop-portal-wlr
+```
+- 2.push this in your autostart scritp
+```bash
+dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP=wlroots
+# The next line of command is not necessary. It is only to avoid some situations where it cannot start automatically
+/usr/lib/xdg-desktop-portal-wlr &
+
+```
+- 3.restart your computer once
+
+## clipboard
+- dependencies
+
+```bash
+yay -S wl-clip-persist wl-clipboard cliphist
+
+```
+
+- put this in you autostart script
+```bash
+# keep clipboard content
+wl-clip-persist --clipboard regular --reconnect-tries 0 &
+
+# clipboard content manager
+wl-paste --type text --watch cliphist store & 
+
+```
+
+## file picker(file selector)
+- dependcy
+```bash
+yay -S xdg-desktop-portal  xdg-desktop-portal-gtk
+```
+`reboot your computre once to apply`
+
+## some config I suggest.
+
+- autostart.sh
+
+```bash
+#! /bin/bash
+
+set +e
+
+# obs
+dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP=wlroots
+/usr/lib/xdg-desktop-portal-wlr &
+
+# notify
+swaync &
+
+# night light
+wlsunset -T 3501 -t 3500 &
+
+# wallpaper
+swaybg -i ~/.config/maomao/wallpaper/room.png &
+
+# top bar
+waybar -c ~/.config/maomao/waybar/config -s ~/.config/maomao/waybar/style.css &
+
+# keep clipboard content
+wl-clip-persist --clipboard regular --reconnect-tries 0 &
+
+# clipboard content manager
+wl-paste --type text --watch cliphist store & 
+
+# xwayland dpi scale
+echo "Xft.dpi: 140" | xrdb -merge #dpi缩放
+gsettings set org.gnome.desktop.interface text-scaling-factor 1.4
+
+# Permission authentication
+/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1 &
+
+```
+
+- config.conf
+```conf
+# cursor size
+cursor_size=24
+env=XCURSOR_SIZE,24
+
+# fcitx5 im
+env=GTK_IM_MODULE,fcitx
+env=QT_IM_MODULE,fcitx
+env=SDL_IM_MODULE,fcitx
+env=XMODIFIERS,@im=fcitx
+env=GLFW_IM_MODULE,ibus
+
+# scale factor about qt (herr is 1.4)
+env=QT_QPA_PLATFORMTHEME,qt5ct
+env=QT_QPA_PLATFORM,wayland
+env=QT_AUTO_SCREEN_SCALE_FACTOR,1
+env=QT_WAYLAND_FORCE_DPI,140
+```
