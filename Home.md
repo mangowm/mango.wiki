@@ -265,6 +265,7 @@ windowrule=Parameter:Values,Parameter:Values,appid:Values,title:Values
 | `isunglobal` | integer | 0-1 | Open as global window(only apply to unmanged window) |
 | `isopenscratchpad` | integer | 0,1,2 | 0:disable,1:normarl scratchpad,2:named scratchpad |
 | `nofadein` | integer | 0-1 | window no fadein animation |
+| `no_force_center` | integer | 0-1 | window no force center |
 
 
 ```conf
