@@ -720,7 +720,7 @@ echo "Xft.dpi: 140" | xrdb -merge #dpi缩放
 gsettings set org.gnome.desktop.interface text-scaling-factor 1.4
 
 # Permission authentication
-/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1 &
+/usr/lib/xfce-polkit/xfce-polkit &
 
 ```
 
