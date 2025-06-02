@@ -262,7 +262,7 @@ windowrule=Parameter:Values,Parameter:Values,appid:Values,title:Values
 | `scratchpad_height` | integer | 1-9999 | Height of window when it is in scratchpad |
 | `isglobal` | integer | 0-1 | Open as global winodw|
 | `isoverlay` | integer | 0-1 | make it always in top layer|
-| `isunglobal` | integer | 0-1 | Open as global window(only apply to unmanged window) |
+| `isunglobal` | integer | 0-1 | Open as unmanaged global window(also not auto get focus) |
 | `isopenscratchpad` | integer | 0,1,2 | 0:disable,1:normarl scratchpad,2:named scratchpad |
 | `nofadein` | integer | 0-1 | window no fadein animation |
 | `no_force_center` | integer | 0-1 | window no force center |
