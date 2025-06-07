@@ -70,6 +70,7 @@ like `MAOMAOCONFIG=/home/xxx/maomao`
 | `animation_type_open` | string | slide | Open animation type (zoom, slide) |
 | `animation_type_close` | string | slide | Close animation type (zoom, slide) |
 | `animation_fade_in` | integer | 1 | Enable fade-in effect (0-disable, 1-enable) |
+| `animation_fade_out` | integer | 1 | Enable fade-out effect (0-disable, 1-enable) |
 | `tag_animation_direction` | integer | 1 | Tag animation direction (1-horizontal, 0-vertical) |
 | `zoom_initial_ratio` | float | 0.5 | Initial zoom ratio |
 | `fadein_begin_opacity` | float | 0.5 | Fade-in starting opacity |
