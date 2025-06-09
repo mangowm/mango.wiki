@@ -24,6 +24,7 @@
 - [Axis Bindings](#axis-bindings)
 - [Gesture Bindings](#gesture-bindings)
 - [Keyboard layout and IME](#keyboard-layout-and-ime)
+  - [ime env for fcitx5](#ime-env-for-fcitx5)
 - [Waybar for maomao](#waybar-for-maomao)
   - [config](#config)
   - [style.css](#stylecss)
@@ -331,7 +332,7 @@ exec=bash reloadsometing.sh
 ## Key Bindings
 
 The key binding format follows this pattern:
-```
+```conf
 bind=<MODIFIERS>,<KEY>,<COMMAND>,<PARAMETERS>
 ```
 - `<MODIFIERS>`: Comma-separated modifier keys (SUPER,CTRL,ALT,SHIFT,NONE),You can combine the keys with `+`, like `SUPER+CTRL+ALT`
@@ -339,6 +340,16 @@ bind=<MODIFIERS>,<KEY>,<COMMAND>,<PARAMETERS>
 - `<KEY>`: The key to bind (keyname from `xev` output)
 - `<COMMAND>`: The action to execute
 - `<PARAMETERS>`: Optional parameters for the command
+
+The modifier and key can use keycode to replace.
+- use keycode bind will ensure that the key bindings are consistent when you switch between different layouts.
+
+```conf
+bind=ALT,code:24,killclient,
+bind=code:64,code:24,killclient,
+bind=code:64+code:133,code:24,killclient,
+bind=Alt+code:133,code:24,killclient,
+```
 
 ### Available Commands
 
@@ -461,12 +472,25 @@ gesturebind=none,down,4,toggleovervie
 ```
 
 ## Keyboard layout and IME
-- you can use this env to set default keyboard layout
+- you can use this env to set default keyboard layout, xkb_rules not support hotload, you need to relogin maomao to apply.
+
+| Setting | Type | Default | Description |
+|---------|------|---------|-------------|
+| `xkb_rules_rules` | string | - | Specifies the name of XKB keyboard mapping rules (e.g., `evdev` or `base`). Usually auto-detected by the system and rarely needs manual configuration. |
+| `xkb_rules_model` | string | - | Defines the keyboard hardware model (e.g., `pc104`, `macbook`), used to match physical layouts of specific keyboards. |
+| `xkb_rules_layout` | string | - | Sets the country/region code for the keyboard layout (e.g., `us`, `de`, `fr`), determining the base language key mapping. |
+| `xkb_rules_variant` | string | - | Specifies layout variants (e.g., `dvorak`, `colemak`, or `intl`) to extend or modify standard layouts. |
+| `xkb_rules_options` | string | - | Additional options (e.g., `ctrl:nocaps`, `compose:prsc`) to enable specific features or further customize behavior. |
+
+example
 ```conf
-env=XKB_DEFAULT_LAYOUT,us,ru
-env=XKB_DEFAULT_OPTIONS,grp:lalt_lshift_toggle
+xkb_rules_rules=xxx
+xkb_rules_model=xxx
+xkb_rules_layout=ru,us
+xkb_rules_variant=xxx
+xkb_rules_options=grp:toggle,ctrl:nocaps
 ```
-- ime env for fcitx5
+### ime env for fcitx5
 ```conf
 env=GTK_IM_MODULE,fcitx
 env=QT_IM_MODULE,fcitx
