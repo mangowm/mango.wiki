@@ -492,7 +492,8 @@ xkb_rules_options=ctrl:nocaps
 ```
 - you can switch layout like this
 ```conf
-bind=SUPER,l,switch_keyboard_layout 
+# code:28 ist `t`, use keycode will make keybind work in all layout
+bind=SUPER,code:28,switch_keyboard_layout 
 ```
 
 ### ime env for fcitx5
