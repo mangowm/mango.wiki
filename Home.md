@@ -398,8 +398,8 @@ bind=Alt+code:133,code:24,killclient,
 | create_virtual_output | - | create a virutal monitor |
 | destroy_all_virtual_output | - | destroy all virutal monitors|
 | increase_proportion | float number (-1 -> 1)  | change scroller window proportion|
-
-
+| switch_keyboard_layout | -  | switch keyboard layout |
+ 
 
 ```conf
 bind=SUPER,r,reload_config
@@ -482,14 +482,19 @@ gesturebind=none,down,4,toggleovervie
 | `xkb_rules_variant` | string | - | Specifies layout variants (e.g., `dvorak`, `colemak`, or `intl`) to extend or modify standard layouts. |
 | `xkb_rules_options` | string | - | Additional options (e.g., `ctrl:nocaps`, `compose:prsc`) to enable specific features or further customize behavior. |
 
-example
+- example
 ```conf
 xkb_rules_rules=xxx
 xkb_rules_model=xxx
 xkb_rules_layout=ru,us
 xkb_rules_variant=xxx
-xkb_rules_options=grp:toggle,ctrl:nocaps
+xkb_rules_options=ctrl:nocaps
 ```
+- you can switch layout like this
+```conf
+bind=SUPER,l,switch_keyboard_layout 
+```
+
 ### ime env for fcitx5
 ```conf
 env=GTK_IM_MODULE,fcitx
