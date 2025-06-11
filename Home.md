@@ -472,7 +472,7 @@ gesturebind=none,down,4,toggleovervie
 ```
 
 ## Keyboard layout and IME
-- you can use this env to set default keyboard layout, xkb_rules not support hotload, you need to relogin maomao to apply.
+- only `xkb_rules_layout` support hot-reload, other options need to restart maomao.
 
 | Setting | Type | Default | Description |
 |---------|------|---------|-------------|
