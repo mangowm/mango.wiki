@@ -387,7 +387,7 @@ bind=Alt+code:133,code:24,killclient,
 | tag | tag_number | Move window to tag |
 | toggletag | tag_number (1-9) | Toggle tag on window |
 | toggleview | tag_number (1-9) | Toggle tag view |
-| focusmon | left/right | Focus monitor |
+| focusmon | left/right/up/down/<monitor name> | Focus monitor |
 | tagmon | left/right | Move window to monitor |
 | incgaps | +/-value (+10)/(-10) | Adjust gap size |
 | togglegaps | - | Toggle gaps |
