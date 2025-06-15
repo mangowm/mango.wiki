@@ -360,6 +360,7 @@ bind=Alt+code:133,code:24,killclient,
 | spawn_on_empty | command,tagnumber | open command on empty tag,if not empty, focus it |
 | quit | - | Quit window manager |
 | killclient | - | Close focused window |
+| focuslast | - | focus last focused window |
 | focusstack | next/prev | Focus next/prev window in stack |
 | focusdir | left/right/up/down | Focus window in direction |
 | exchange_client | left/right/up/down | Swap window position |
