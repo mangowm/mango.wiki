@@ -387,8 +387,8 @@ bind=Alt+code:133,code:24,killclient,
 | tag | tag_number | Move window to tag |
 | toggletag | tag_number (1-9) | Toggle tag on window |
 | toggleview | tag_number (1-9) | Toggle tag view |
-| focusmon | left/right/up/down/monitorName | Focus monitor |
-| tagmon | left/right | Move window to monitor |
+| focusmon | left/right/up/down/[monitorName] | Focus monitor,monitorName is monitor name string |
+| tagmon | left/right/up/down,[keeptag] | Move window to monitor, keeptag is 0 or 1 |
 | incgaps | +/-value (+10)/(-10) | Adjust gap size |
 | togglegaps | - | Toggle gaps |
 | smartmovewin | left/right/up/down | Move window by auto distance |
