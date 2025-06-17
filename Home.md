@@ -134,6 +134,7 @@ when you in ov mode, you can use right mouse button to close window, and left mo
 | Setting | Type | Default | Description |
 |---------|------|---------|-------------|
 | `xwayland_persistence` | integer | 1 | (0 or 1) enable xwayland persistence(need relogin to take effect) |
+| `syncobj_enable` | integer | 0 | (0 or 1) enable drm_syncobj(need relogin to take effect) |
 | `axis_bind_apply_timeout` | integer | 100 | Detect the intervals of consecutive scroll for axisbind |
 | `focus_on_activate` | integer | 1 | (0 or 1) Focus window when window send activate event (0-disable, 1-enable) |
 | `bypass_surface_visibility` | integer | 0 | (0 or 1) Bypass surface visibility check |
