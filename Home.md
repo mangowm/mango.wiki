@@ -775,5 +775,6 @@ env=GLFW_IM_MODULE,ibus
 # scale factor about qt (herr is 1.4)
 env=QT_QPA_PLATFORMTHEME,qt5ct
 env=QT_AUTO_SCREEN_SCALE_FACTOR,1
+env=QT_QPA_PLATFORM,Wayland;xcb
 env=QT_WAYLAND_FORCE_DPI,140
 ```
