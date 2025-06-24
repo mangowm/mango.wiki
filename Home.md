@@ -1,6 +1,7 @@
 - [Config path](#config-path)
   - [use default config path](#use-default-config-path)
   - [custom config path](#custom-config-path)
+- [Window Effects Configuration](#window-effects-configuration)
 - [Animation Configuration](#animation-configuration)
 - [Scroller Layout Settings](#scroller-layout-settings)
 - [Master-Stack Layout Settings](#master-stack-layout-settings)
@@ -42,7 +43,6 @@
 - [some config I suggest.](#some-config-i-suggest)
 
 
-
 ## Config path
 
 ### use default config path
@@ -62,6 +62,29 @@ chmod +x ~/.config/maomao/autostart.sh
 ### custom config path
 you can use `MAOMAOCONFIG` env to set the config-folder-path and the autostart-folder-patch
 like `MAOMAOCONFIG=/home/xxx/maomao`
+
+## Window Effects Configuration
+
+| Setting | Type | Default | Description |
+|---------|------|---------|-------------|
+| `blur` | integer | 0 | Enable window blur (0-disable, 1-enable) |
+| `blur_layer` | integer | 0 | Enable layer blur (0-disable, 1-enable) |
+| `blur_params_num_passes` | integer | 2 | Number of blur passes |
+| `blur_params_radius` | integer | 5 | Blur radius |
+| `blur_params_noise` | float | 0.02 | Blur noise level |
+| `blur_params_brightness` | float | 0.9 | Blur brightness adjustment |
+| `blur_params_contrast` | float | 0.9 | Blur contrast adjustment |
+| `blur_params_saturation` | float | 1.2 | Blur saturation adjustment |
+| `shadows` | integer | 0 | Enable window shadows (0-disable, 1-enable) |
+| `shadows_size` | integer | 10 | Shadow size |
+| `shadows_blur` | integer | 15 | Shadow blur amount |
+| `shadows_position_x` | integer | 0 | Shadow X offset |
+| `shadows_position_y` | integer | 0 | Shadow Y offset |
+| `shadowscolor` | hex color | 0x000000ff | Shadow color (ARGB format) |
+| `border_radius` | integer | 6 | Window border radius |
+| `no_radius_when_single` | integer | 0 | Disable radius when single window (0-disable, 1-enable) |
+| `focused_opacity` | float | 1.0 | Opacity of focused window (0.0-1.0) |
+| `unfocused_opacity` | float | 1.0 | Opacity of unfocused window (0.0-1.0) |
 
 ## Animation Configuration
 
@@ -270,6 +293,8 @@ windowrule=Parameter:Values,Parameter:Values,appid:Values,title:Values
 | `isopenscratchpad` | integer | 0,1,2 | 0:disable,1:normarl scratchpad,2:named scratchpad |
 | `nofadein` | integer | 0-1 | window no fadein animation |
 | `no_force_center` | integer | 0-1 | window no force center |
+| `focused_opacity` | integer | 0-1 | window focused opacity |
+| `unfocused_opacity` | integer | 0-1 | window unfocused opacity |
 
 
 ```conf
