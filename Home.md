@@ -69,6 +69,7 @@ like `MAOMAOCONFIG=/home/xxx/maomao`
 |---------|------|---------|-------------|
 | `blur` | integer | 0 | Enable window blur (0-disable, 1-enable) |
 | `blur_layer` | integer | 0 | Enable layer blur (0-disable, 1-enable) |
+| `blur_optimized` | integer | 1 | Cache wallpaper ask blur backgroup,significantly reduce gpu usage (0-disable, 1-enable) |
 | `blur_params_num_passes` | integer | 2 | Number of blur passes |
 | `blur_params_radius` | integer | 5 | Blur radius |
 | `blur_params_noise` | float | 0.02 | Blur noise level |
