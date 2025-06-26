@@ -15,6 +15,7 @@
 - [Appearance Settings](#appearance-settings)
 - [Tag Rules](#tag-rules)
   - [support layout\_name](#support-layout_name)
+- [Layer Rules](#layer-rules)
 - [Window Rules](#window-rules)
 - [Monitor Rules](#monitor-rules)
 - [Env setting](#env-setting)
@@ -238,7 +239,6 @@ Format:
 ```conf
 tagrule=id:Values,Parameter:Values,Parameter:Values
 ```
-
 ### support layout_name
 - tile
 - scroller
@@ -251,9 +251,27 @@ tagrule=id:Values,Parameter:Values,Parameter:Values
 | Parameter | Type | Values | Description |
 |-----------|------|--------|-------------|
 | `id` | integer | 1-9 | Match by tags id |
-| `layout_name` | string | layout_name | set layout |
+| `layout_name` | string | layout_name | layer namespace |
 | `no_render_border` | integer | 0 or 1 | diable render border |
 
+## Layer Rules
+- you can set all parameter in one line
+
+Format:
+```conf 
+layerrule=layer_name:Values,Parameter:Values,Parameter:Values
+```
+
+| Parameter | Type | Values | Description |
+|-----------|------|--------|-------------|
+| `layer_name` | string | layer_name | set layer |
+| `noblur` | integer | 0 or 1 | disable blur |
+
+- you can use `mmsg -e` to get the last open layer name
+
+```conf
+layerrule=layer_name:wofi,noblur:1
+```
 
 ## Window Rules
 
