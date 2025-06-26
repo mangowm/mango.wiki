@@ -270,7 +270,8 @@ layerrule=layer_name:Values,Parameter:Values,Parameter:Values
 - you can use `mmsg -e` to get the last open layer name
 
 ```conf
-layerrule=layer_name:wofi,noblur:1
+# no blur slurp select layer
+layerrule=noblur:1,layer_name:selection
 ```
 
 ## Window Rules
