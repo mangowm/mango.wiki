@@ -271,31 +271,31 @@ windowrule=Parameter:Values,Parameter:Values,appid:Values,title:Values
 | `appid` | string | Any | Match by application ID, support regex |
 | `title` | string | Any | Match by window title, support regex |
 | `tags` | integer | 1-9 | Assign to specific tag |
-| `isfloating` | integer | 0-1 | Force floating state |
-| `isfullscreen` | integer | 0-1 | Force fullscreen state |
+| `isfloating` | integer | 0,1 | Force floating state |
+| `isfullscreen` | integer | 0,1 | Force fullscreen state |
 | `scroller_proportion` | float | 0.1-1.0 | Set scroller proportion |
 | `animation_type_open` | string | zoom,slide,none | Set open animation |
 | `animation_type_close` | string | zoom,slide | Set close animation |
-| `isnoborder` | integer | 0-1 | Remove window border |
+| `isnoborder` | integer | 0,1 | Remove window border |
 | `monitor` | integer | 0-99999 | Assign to monitor |
 | `offsetx` | integer | -100-100 | X offset from center (%) |
 | `offsety` | integer | -100-100 | Y offset from center (%) |
 | `width` | integer | 0-9999 | Window width |
 | `height` | integer | 0-9999 | Window height |
-| `isterm` | integer | 0-1 | new gui window will replace the isterm window when it is opened by the isterm window  |
-| `noswallow` | integer | 0-1 | the window will not replace the isterm window  |
+| `isterm` | integer | 0,1 | new gui window will replace the isterm window when it is opened by the isterm window  |
+| `noswallow` | integer | 0,1 | the window will not replace the isterm window  |
 | `globalkeybinding` | string | [mod scombination][-][key] | Global keybinding(only work for wayland app) |
-| `isopensilent` | integer | 0-1 | Open without focus |
+| `isopensilent` | integer | 0,1 | Open without focus |
 | `scratchpad_width` | integer | 1-9999 | Width of window when it is in scratchpad |
 | `scratchpad_height` | integer | 1-9999 | Height of window when it is in scratchpad |
-| `isglobal` | integer | 0-1 | Open as global winodw|
-| `isoverlay` | integer | 0-1 | make it always in top layer|
-| `isunglobal` | integer | 0-1 | Open as unmanaged global window(for desktop pets or Camera window) |
+| `isglobal` | integer | 0,1 | Open as global winodw|
+| `isoverlay` | integer | 0,1 | make it always in top layer|
+| `isunglobal` | integer | 0,1 | Open as unmanaged global window(for desktop pets or Camera window) |
 | `isopenscratchpad` | integer | 0,1,2 | 0:disable,1:normarl scratchpad,2:named scratchpad |
-| `nofadein` | integer | 0-1 | window no fadein animation |
-| `no_force_center` | integer | 0-1 | window no force center |
-| `focused_opacity` | integer | 0-1 | window focused opacity |
-| `unfocused_opacity` | integer | 0-1 | window unfocused opacity |
+| `nofadein` | integer | 0,1 | window no fadein animation |
+| `no_force_center` | integer | 0,1 | window no force center |
+| `focused_opacity` | integer | 0,1 | window focused opacity |
+| `unfocused_opacity` | integer | 0,1 | window unfocused opacity |
 
 
 ```conf
@@ -403,7 +403,7 @@ bind=Alt+code:133,code:24,killclient,
 | toggle_render_border | - | Toggle whether to render border |
 | toggle_scratchpad | - | Toggle scratchpad |
 | toggle_name_scratchpad | (appid,title,width,height,cmd) (a,none,1,1,foot)/(none,b,1,1,foot) | [namescratchpad](https://github.com/DreamMaoMao/maomaowm/pull/66)|
-| set_proportion | float number (0-1) | Set scroller window proportion |
+| set_proportion | float number (0.0-1.0) | Set scroller window proportion |
 | switch_proportion_preset | - | Cycle proportion presets of scroller window |
 | incnmaster | +1/-1 | Adjust master window count |
 | setmfact | +/-value (+10)/(-10) | Adjust master area factor |
