@@ -243,13 +243,22 @@ tagrule=id:Values,Parameter:Values,Parameter:Values
 tagrule=id:Values,monitor_name:eDP-1,Parameter:Values,Parameter:Values
 ```
 ### support layout_name
-- tile
-- scroller
-- monocle
-- grid
-- dwindle
-- spiral
-- deck
+- horizontal layout
+  - tile
+  - scroller
+  - monocle
+  - grid
+  - dwindle
+  - spiral
+  - deck
+- vertical layout
+  - vertical_tile
+  - vertical_scroller
+  - vertical_monocle
+  - vertical_grid
+  - vertical_dwindle
+  - vertical_spiral
+  - vertical_deck
 
 | Parameter | Type | Values | Description |
 |-----------|------|--------|-------------|
