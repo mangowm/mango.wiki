@@ -65,12 +65,14 @@ you can use `MAOMAOCONFIG` env to set the config-folder-path and the autostart-f
 like `MAOMAOCONFIG=/home/xxx/maomao`
 
 ## Window Effects Configuration
+- `blur` has relatively high requirements for computer performance. If your computer's performance configuration is not very good, it is not recommended to enable it.
+- `blur_optimized` will cache wallpaper ask blur backgroup,significantly reduce gpu usage.Disabling it will significantly increase gpu consumption and may cause rendering lag.
 
 | Setting | Type | Default | Description |
 |---------|------|---------|-------------|
 | `blur` | integer | 0 | Enable window blur (0-disable, 1-enable) |
 | `blur_layer` | integer | 0 | Enable layer blur (0-disable, 1-enable) |
-| `blur_optimized` | integer | 1 | Cache wallpaper ask blur backgroup,significantly reduce gpu usage (0-disable, 1-enable) |
+| `blur_optimized` | integer | 1 | Enable blur background cache (0-disable, 1-enable) |
 | `blur_params_num_passes` | integer | 2 | Number of blur passes |
 | `blur_params_radius` | integer | 5 | Blur radius |
 | `blur_params_noise` | float | 0.02 | Blur noise level |
