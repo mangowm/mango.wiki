@@ -234,10 +234,13 @@ this setting not support hotload , need relogin maomao to apply.
 
 ## Tag Rules
 - you can set all parameter in one line
+- If only `id` is set, the rule matches when the id matches.
+- If both `id` and `monitor_name` are set, the rule matches only if both `id` and `monitor_name` match.
 
 Format:
 ```conf
 tagrule=id:Values,Parameter:Values,Parameter:Values
+tagrule=id:Values,monitor_name:eDP-1,Parameter:Values,Parameter:Values
 ```
 ### support layout_name
 - tile
@@ -251,6 +254,7 @@ tagrule=id:Values,Parameter:Values,Parameter:Values
 | Parameter | Type | Values | Description |
 |-----------|------|--------|-------------|
 | `id` | integer | 1-9 | Match by tags id |
+| `monitor_name` | string | monitor name | Match by monitor name |
 | `layout_name` | string | layout_name | layer namespace |
 | `no_render_border` | integer | 0 or 1 | diable render border |
 
