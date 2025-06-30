@@ -95,7 +95,7 @@ like `MAOMAOCONFIG=/home/xxx/maomao`
 | Setting | Type | Default | Description |
 |---------|------|---------|-------------|
 | `animations` | integer | 1 | Enable animations (0-disable, 1-enable) |
-| `layer_animations` | integer | 1 | Enable layer animations (0-disable, 1-enable) |
+| `layer_animations` | integer | 0 | Enable layer animations (0-disable, 1-enable) |
 | `animation_type_open` | string | slide | Open animation type (zoom, slide) |
 | `animation_type_close` | string | slide | Close animation type (zoom, slide) |
 | `animation_fade_in` | integer | 1 | Enable fade-in effect (0-disable, 1-enable) |
