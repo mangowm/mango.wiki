@@ -163,7 +163,7 @@ When you are in overview mode, you can use the right mouse button to close a win
 | `syncobj_enable` | integer | 0 | (0 or 1) Enable drm_syncobj (needs a relogin to take effect) |
 | `axis_bind_apply_timeout` | integer | 100 | Detect the intervals of consecutive scroll for axisbind |
 | `focus_on_activate` | integer | 1 | (0 or 1) Focus window when window send activate event (0-disable, 1-enable) |
-| `bypass_surface_visibility` | integer | 0 | (0 or 1) Bypass surface visibility check |
+| `inhibit_regardless_of_visibility` | integer | 0 | (0 or 1) Invisible clients can also trigger idle inhibit |
 | `sloppyfocus` | integer | 1 | (0 or 1) Focus follow mouse move |
 | `warpcursor` | integer | 1 | (0 or 1) Cursor warping when focus change|
 | `focus_cross_monitor` | integer | 0 | (0 or 1) Focus across monitors |
