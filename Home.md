@@ -10,8 +10,7 @@
   - [Notice](#notice)
 - [Miscellaneous Settings](#miscellaneous-settings)
 - [Keyboard Settings](#keyboard-settings)
-- [Trackpad Settings](#trackpad-settings)
-- [Mouse Settings](#mouse-settings)
+- [Trackpad Settings \& Mouse Settings](#trackpad-settings--mouse-settings)
 - [Appearance Settings](#appearance-settings)
 - [Tag Rules](#tag-rules)
   - [support layout\_name](#support-layout_name)
@@ -186,7 +185,7 @@ When you are in overview mode, you can use the right mouse button to close a win
 | `numlockon` | integer | 1 |(0 or 1) Numlock state on startup |
 
 
-## Trackpad Settings
+## Trackpad Settings & Mouse Settings
 - notice
 These settings do not support hotloading, you will need to restart maomao for them to apply.
 
@@ -200,20 +199,45 @@ These settings do not support hotloading, you will need to restart maomao for th
 | `left_handed` | integer | 0 | (0 or 1) Left-handed mode |
 | `middle_button_emulation` | integer | 0 |(0 or 1)  Middle mouse button emulation |
 | `swipe_min_threshold` | integer | 20 | Minimum swipe threshold |
-
-## Mouse Settings
-`These settings do not support hotloading, maomao will need to be restarted for them to apply.`
-
-- accel_profile
-  - 0 : Don't use accel
-  - 1 : No dynamic acceleration. Pointer speed = original input speed × (1 + accel_speed).
-  - 2 : Slow movement leads to less acceleration, while fast movement leads to more acceleration.
-
-| Setting | Type | Default | Description |
-|---------|------|---------|-------------|
 | `mouse_natural_scrolling` | integer | 0 |(0 or 1)  Natural scrolling for mouse |
 | `accel_profile` | integer | 2 |(0 or 1 or 2)  accel mode |
 | `accel_speed` | float | 0.0 |(-1 - 1)  accel speed |
+| `scroll_method` | integer | 1 | (0: none, 1: two-finger, 2: edge, 4: button) Scrolling method for touchpads |
+| `click_method` | integer | 1 | (0: none, 1: button areas, 2: clickfinger) Method for triggering button clicks on touchpads |
+| `send_events_mode` | integer | 0 | (0: enabled, 1: disabled, 2: disabled on external mouse) Controls when events are sent from the device |
+| `button_map` | integer | 0 | (0:left/right/middle, 1:left/middle/right) |
+
+**Detailed Descriptions:**
+
+1. **scroll_method**  
+   Configures the scrolling technique for touchpads:  
+   - `0`: Never send scroll events instead of pointer motion events.
+   - `1`: Send scroll events when two fingers are logically down on the device.
+   - `2`: Send scroll events when a finger moves along the bottom or right edge of a device.
+   - `4`: Send scroll events when a button is down and the device moves along a scroll-capable axis.
+
+2. **click_method**  
+   Configures how touchpad clicks are registered:  
+   - `0`: No software click emulation.
+   - `1`: Use software-button areas to generate button events.
+   - `2`: The number of fingers decides which button press to generate.
+
+3. **send_events_mode**  
+   Controls event delivery behavior:  
+   - `0`: Send events from this device normally.
+   - `1`: Do not send events through this device. 
+   - `2`: If an external pointer device is plugged in, do not send events from this device.
+
+4. **button_map**  
+    The 1/2/3 finger tap maps to mouse buttons:  
+    - `0`: left/right/middle  
+    - `1`: left/middle/right
+
+5. **accel_profile**
+  - `0` : Don't use accel
+  - `1` : No dynamic acceleration. Pointer speed = original input speed × (1 + accel_speed).
+  - `2` : Slow movement leads to less acceleration, while fast movement leads to more acceleration.
+
 
 
 ## Appearance Settings
