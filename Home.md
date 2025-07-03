@@ -353,6 +353,7 @@ windowrule=Parameter:Values,Parameter:Values,appid:Values,title:Values
 | `isopenscratchpad` | integer | 0,1,2 | 0: disable, 1: normal scratchpad, 2: named scratchpad |
 | `nofadein` | integer | 0,1 | Window ignores fadein animation |
 | `no_force_center` | integer | 0,1 | Window does not force center |
+| `noopenmaximized` | integer | 0,1 | Window does not open as maximized mode |
 | `focused_opacity` | integer | 0,1 | Window focused opacity |
 | `unfocused_opacity` | integer | 0,1 | Window unfocused opacity |
 
