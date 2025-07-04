@@ -80,6 +80,7 @@ like `MAOMAOCONFIG=/home/xxx/maomao`
 | `blur_params_contrast` | float | 0.9 | Blur contrast adjustment |
 | `blur_params_saturation` | float | 1.2 | Blur saturation adjustment |
 | `shadows` | integer | 0 | Enable window shadows (0-disable, 1-enable) |
+| `layer_shadows` | integer | 0 | Enable layer shadows (0-disable, 1-enable) |
 | `shadows_size` | integer | 10 | Shadow size |
 | `shadows_blur` | integer | 15 | Shadow blur amount |
 | `shadows_position_x` | integer | 0 | Shadow X offset |
@@ -306,6 +307,7 @@ layerrule=layer_name:Values,Parameter:Values,Parameter:Values
 | `layer_name` | string | layer_name | Set layer |
 | `noblur` | integer | 0 or 1 | Disable blur |
 | `noanim` | integer | 0 or 1 | Disable layer animation |
+| `noshadow` | integer | 0 or 1 | Disable layer shadow |
 
 - you can use `mmsg -e` to get the last open layer name
 
