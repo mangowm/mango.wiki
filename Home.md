@@ -249,6 +249,8 @@ These settings do not support hotloading, you will need to restart maomao for th
 | `gappiv` | integer | 5 | Vertical inner gap |
 | `gappoh` | integer | 10 | Horizontal outer gap |
 | `gappov` | integer | 10 | Vertical outer gap |
+| `scratchpad_width_ratio` | float | 0.8 | (0.1-1.0) scratchpad width ratio |
+| `scratchpad_height_ratio` | float | 0.9 | (0.1-1.0) scratchpad height ratio |
 | `borderpx` | integer | 4 | Border width |
 | `rootcolor` | hex | 0x201b14ff | Root window color |
 | `bordercolor` | hex | 0x444444ff | Border color |
