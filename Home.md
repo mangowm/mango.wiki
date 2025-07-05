@@ -80,6 +80,7 @@ like `MAOMAOCONFIG=/home/xxx/maomao`
 | `blur_params_contrast` | float | 0.9 | Blur contrast adjustment |
 | `blur_params_saturation` | float | 1.2 | Blur saturation adjustment |
 | `shadows` | integer | 0 | Enable window shadows (0-disable, 1-enable) |
+| `shadow_only_floating` | integer | 1 | Only draw shadows for floating windows (0-disable, 1-enable) |
 | `layer_shadows` | integer | 0 | Enable layer shadows (0-disable, 1-enable) |
 | `shadows_size` | integer | 10 | Shadow size |
 | `shadows_blur` | integer | 15 | Shadow blur amount |
