@@ -355,7 +355,7 @@ windowrule=Parameter:Values,Parameter:Values,appid:Values,title:Values
 | `isglobal` | integer | 0,1 | Open as global winodw|
 | `isoverlay` | integer | 0,1 | Make it always in top layer|
 | `isunglobal` | integer | 0,1 | Open as unmanaged global window (for desktop pets or camerawindows) |
-| `isopenscratchpad` | integer | 0,1,2 | 0: disable, 1: normal scratchpad, 2: named scratchpad |
+| `isnamedscratchpad` | integer | 0,1 | 0: disable, 1: named scratchpad |
 | `nofadein` | integer | 0,1 | Window ignores fadein animation |
 | `no_force_center` | integer | 0,1 | Window does not force center |
 | `noopenmaximized` | integer | 0,1 | Window does not open as maximized mode |
