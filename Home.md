@@ -475,7 +475,7 @@ bind=Alt+code:133,code:24,killclient,
 | incnmaster | +1/-1 | Adjust master window count |
 | setmfact | +/-value (+10)/(-10) | Adjust master area factor |
 | setsmfact | +/-value (+10)/(-10) | Adjust spiral/dwindle factor |
-| zoom | - | Zoom focused window |
+| zoom | - | exchange with master window |
 | setlayout | layout_name (scroller) | Set specific layout |
 | switch_layout | - | Cycle through layouts |
 | view | tag_number | View specific tag |
