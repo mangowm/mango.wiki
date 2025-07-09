@@ -193,6 +193,7 @@ These settings do not support hotloading, you will need to restart maomao for th
 
 | Setting | Type | Default | Description |
 |---------|------|---------|-------------|
+| `disable_trackpad` | integer | 0 | (0 or 1) Disable trackpad |
 | `tap_to_click` | integer | 1 | (0 or 1) Enable tap to click |
 | `tap_and_drag` | integer | 1 | (0 or 1) Enable tap and drag |
 | `drag_lock` | integer | 1 | (0 or 1) Enable drag lock |
