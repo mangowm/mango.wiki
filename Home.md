@@ -98,8 +98,10 @@ like `MAOMAOCONFIG=/home/xxx/maomao`
 |---------|------|---------|-------------|
 | `animations` | integer | 1 | Enable animations (0-disable, 1-enable) |
 | `layer_animations` | integer | 0 | Enable layer animations (0-disable, 1-enable) |
-| `animation_type_open` | string | slide | Open animation type (zoom, slide) |
-| `animation_type_close` | string | slide | Close animation type (zoom, slide) |
+| `animation_type_open` | string | slide | Open animation type (zoom, slide, fade) |
+| `animation_type_close` | string | slide | Close animation type (zoom, slide, fade) |
+| `layer_animation_type_open` | string | slide | Open layer animation type (slide, fade) |
+| `layer_animation_type_close` | string | slide | Close layer animation type (slide,  fade) |
 | `animation_fade_in` | integer | 1 | Enable fade-in effect (0-disable, 1-enable) |
 | `animation_fade_out` | integer | 1 | Enable fade-out effect (0-disable, 1-enable) |
 | `tag_animation_direction` | integer | 1 | Tag animation direction (1-horizontal, 0-vertical) |
@@ -309,6 +311,8 @@ layerrule=layer_name:Values,Parameter:Values,Parameter:Values
 | Parameter | Type | Values | Description |
 |-----------|------|--------|-------------|
 | `layer_name` | string | layer_name | Set layer |
+| `animation_type_open` | string | slide, fade | Set open animation |
+| `animation_type_close` | string | slide, fade | Set close animation |
 | `noblur` | integer | 0 or 1 | Disable blur |
 | `noanim` | integer | 0 or 1 | Disable layer animation |
 | `noshadow` | integer | 0 or 1 | Disable layer shadow |
