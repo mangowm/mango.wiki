@@ -106,7 +106,7 @@ like `MAOMAOCONFIG=/home/xxx/maomao`
 | `animation_fade_out` | integer | 1 | Enable fade-out effect (0-disable, 1-enable) |
 | `tag_animation_direction` | integer | 1 | Tag animation direction (1-horizontal, 0-vertical) |
 | `zoom_initial_ratio` | float | 0.3 | Initial zoom ratio |
-| `zoom_end_ratio` | float | 0.8 | Initial zoom ratio |
+| `zoom_end_ratio` | float | 0.8 | End zoom ratio |
 | `fadein_begin_opacity` | float | 0.5 | Fade-in starting opacity |
 | `fadeout_begin_opacity` | float | 0.8 | Fade-out starting opacity |
 | `animation_duration_move` | integer | 500 | Move animation duration (ms) |
