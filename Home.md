@@ -100,12 +100,13 @@ like `MAOMAOCONFIG=/home/xxx/maomao`
 | `layer_animations` | integer | 0 | Enable layer animations (0-disable, 1-enable) |
 | `animation_type_open` | string | slide | Open animation type (zoom, slide, fade, none) |
 | `animation_type_close` | string | slide | Close animation type (zoom, slide, fade, none) |
-| `layer_animation_type_open` | string | slide | Open layer animation type (slide, fade, none) |
-| `layer_animation_type_close` | string | slide | Close layer animation type (slide,  fade, none) |
+| `layer_animation_type_open` | string | slide | Open layer animation type (slide,zoom, fade, none) |
+| `layer_animation_type_close` | string | slide | Close layer animation type (slide, zoom, fade, none) |
 | `animation_fade_in` | integer | 1 | Enable fade-in effect (0-disable, 1-enable) |
 | `animation_fade_out` | integer | 1 | Enable fade-out effect (0-disable, 1-enable) |
 | `tag_animation_direction` | integer | 1 | Tag animation direction (1-horizontal, 0-vertical) |
-| `zoom_initial_ratio` | float | 0.5 | Initial zoom ratio |
+| `zoom_initial_ratio` | float | 0.3 | Initial zoom ratio |
+| `zoom_end_ratio` | float | 0.8 | Initial zoom ratio |
 | `fadein_begin_opacity` | float | 0.5 | Fade-in starting opacity |
 | `fadeout_begin_opacity` | float | 0.8 | Fade-out starting opacity |
 | `animation_duration_move` | integer | 500 | Move animation duration (ms) |
@@ -311,8 +312,8 @@ layerrule=layer_name:Values,Parameter:Values,Parameter:Values
 | Parameter | Type | Values | Description |
 |-----------|------|--------|-------------|
 | `layer_name` | string | layer_name | Set layer |
-| `animation_type_open` | string | slide, fade, none | Set open animation |
-| `animation_type_close` | string | slide, fade, none | Set close animation |
+| `animation_type_open` | string | slide, zoom, fade, none | Set open animation |
+| `animation_type_close` | string | slide, zoom, fade, none | Set close animation |
 | `noblur` | integer | 0 or 1 | Disable blur |
 | `noanim` | integer | 0 or 1 | Disable layer animation |
 | `noshadow` | integer | 0 or 1 | Disable layer shadow |
@@ -343,8 +344,8 @@ windowrule=Parameter:Values,Parameter:Values,appid:Values,title:Values
 | `isfloating` | integer | 0,1 | Force floating state |
 | `isfullscreen` | integer | 0,1 | Force fullscreen state |
 | `scroller_proportion` | float | 0.1-1.0 | Set scroller proportion |
-| `animation_type_open` | string | zoom,slide,none | Set open animation |
-| `animation_type_close` | string | zoom,slide,none | Set close animation |
+| `animation_type_open` | string | zoom,slide,fade,none | Set open animation |
+| `animation_type_close` | string | zoom,slide,fade,none | Set close animation |
 | `isnoborder` | integer | 0,1 | Remove window border |
 | `monitor` | integer | 0-99999 | Assign to monitor |
 | `offsetx` | integer | -100-100 | X offset from center (%) |
