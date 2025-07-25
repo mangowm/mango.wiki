@@ -386,7 +386,7 @@ If you use xwayland, don't set any display to negative coordinates, as this will
 
 | Parameter | Format | Example | Description |
 |-----------|--------|---------|-------------|
-| `monitorrule` | name,mfact,nmaster,layout,transform,scale,x,y | eDP-1,0.55,1,tile,0,1,0,0 | Configure monitor properties |
+| `monitorrule` | name,mfact,nmaster,layout,transform,scale,x,y,width,height,refreshrate | eDP-1,0.55,1,tile,0,1,0,0,1920,1080,60 | Configure monitor properties |
 
 Transform values:
 - 0: No transform
@@ -400,8 +400,8 @@ Transform values:
 
 - example
 ```conf
-monitorrule=eDP-1,0.55,1,tile,0,1,0,0
-monitorrule=HDMI-A-1,0.55,1,tile,0,1,1925,0
+monitorrule=eDP-1,0.55,1,tile,0,1,0,0,1920,1080,60
+monitorrule=HDMI-A-1,0.55,1,tile,0,1,1925,0,2560,1440,144
 ```
 
 ## Env setting
