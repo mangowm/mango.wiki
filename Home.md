@@ -759,8 +759,17 @@ windowrule=isnamedscratchpad:1,width:1280,height:800,appid:st-yazi
 
 
 ## Ipc
-
-Refer to [ipc](https://github.com/DreamMaoMao/mmsg)
+you can use `mmsg` command to send ipc message to control maomao or get message from maomao.
+example:
+```bash
+# get message from maomao
+mmsg -g
+# reload config
+mmsg -d reload_config
+# quit maomao
+mmsg -d quit
+```
+more details refer to [ipc](https://github.com/DreamMaoMao/mmsg)
 
 ## Virtual Monitor
 
