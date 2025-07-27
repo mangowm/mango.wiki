@@ -378,7 +378,6 @@ windowrule=isopensilent:1,appid:com.obsproject.Studio
 
 ## Monitor Rules
 - notice
-These settings do not support hotloading, you will need to restart maomao for them to apply.
 
 If you use xwayland, don't set any display to negative coordinates, as this will cause the click event to be abnormal, refer to this
 [xwayland issue](https://gitlab.freedesktop.org/xorg/xserver/-/issues/899)
