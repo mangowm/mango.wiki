@@ -27,7 +27,7 @@
 - [Gesture Bindings](#gesture-bindings)
 - [Keyboard layout and IME](#keyboard-layout-and-ime)
   - [ime env for fcitx5](#ime-env-for-fcitx5)
-- [Waybar for maomao](#waybar-for-maomao)
+- [Waybar for mango](#waybar-for-mango)
   - [config](#config)
   - [style.css](#stylecss)
 - [Custom animation](#custom-animation)
@@ -48,21 +48,21 @@
 
 ### using the default config path
 
-- the default config path is `~/.config/maomao/config.conf`
+- the default config path is `~/.config/mango/config.conf`
 
-- the default autostart path is `~/.config/maomao/autostart.sh`
+- the default autostart path is `~/.config/mango/autostart.sh`
 
-- the fallback config path is in `/etc/maomao/config.conf`, you can find the default config here
+- the fallback config path is in `/etc/mango/config.conf`, you can find the default config here
 
 ```sh
-cp /etc/maomao/config.conf ~/.config/maomao/config.conf
-touch ~/.config/maomao/autostart.sh
-chmod +x ~/.config/maomao/autostart.sh
+cp /etc/mango/config.conf ~/.config/mango/config.conf
+touch ~/.config/mango/autostart.sh
+chmod +x ~/.config/mango/autostart.sh
 ```
 
 ### custom config path
-you can use `MAOMAOCONFIG` env to set the config-folder-path and the autostart-folder-patch
-like `MAOMAOCONFIG=/home/xxx/maomao`
+you can use `MANGOCONFIG` env to set the config-folder-path and the autostart-folder-patch
+like `MANGOCONFIG=/home/xxx/mango`
 
 ## Window Effects Configuration
 - `blur` Has a relatively high impact on computer performance. If your computer's hardware is lacking, it is not recommended to enable it.
@@ -192,7 +192,7 @@ When you are in overview mode, you can use the right mouse button to close a win
 
 ## Trackpad Settings & Mouse Settings
 - notice
-These settings do not support hotloading, you will need to restart maomao for them to apply.
+These settings do not support hotloading, you will need to restart mango for them to apply.
 
 | Setting | Type | Default | Description |
 |---------|------|---------|-------------|
@@ -415,7 +415,7 @@ env=HELLO,word
 
 ## Exec setting
 ``exec`` will run every time after a config reload
-``exec-once`` will only exec once after maomao startup
+``exec-once`` will only exec once after mango startup
 
 ```conf
 exec-once=<COMMAND>
@@ -426,7 +426,7 @@ For example:
 exec-once=waybar
 exec=bash reloadsomething.sh
 ```
-Here waybar will only run when maomao is started for the first time, and reloadsomething.sh will run every time the config is hotloaded.
+Here waybar will only run when mango is started for the first time, and reloadsomething.sh will run every time the config is hotloaded.
 
 ## Key Bindings
 
@@ -474,7 +474,7 @@ bind=Alt+code:133,code:24,killclient,
 | restore_minized | - | Restore minimized window |
 | toggle_render_border | - | Toggle whether to render border |
 | toggle_scratchpad | - | Toggle scratchpad |
-| toggle_name_scratchpad | (appid,title,width,height,cmd) (a,none,1,1,foot)/(none,b,1,1,foot) | [namescratchpad](https://github.com/DreamMaoMao/maomaowm/pull/66)|
+| toggle_name_scratchpad | (appid,title,width,height,cmd) (a,none,1,1,foot)/(none,b,1,1,foot) | Toggle scratchpad |
 | set_proportion | float number (0.0-1.0) | Set scroller window proportion |
 | switch_proportion_preset | - | Cycle proportion presets of scroller window |
 | incnmaster | +1/-1 | Adjust master window count |
@@ -577,7 +577,7 @@ gesturebind=none,down,4,toggleovervie
 ```
 
 ## Keyboard layout and IME
-- only `xkb_rules_layout` support hot-reload, other options need to restart maomao.
+- only `xkb_rules_layout` support hot-reload, other options need to restart mango.
 
 | Setting | Type | Default | Description |
 |---------|------|---------|-------------|
@@ -610,14 +610,14 @@ env=XMODIFIERS,@im=fcitx
 env=GLFW_IM_MODULE,ibus
 ```
 
-## Waybar for maomao
+## Waybar for mango
 
 - you can also use the dwl moudle in waybar to show tags and window title
   refer to waybar wiki: [dwl-module](https://github.com/Alexays/Waybar/wiki/Module:-Dwl)
 
 - You can find my sample config here
 
-[waybar rice for maomao](https://github.com/DreamMaoMao/waybar-config)
+[waybar rice for mango](https://github.com/DreamMaoMao/waybar-config)
 
 ### config
 ```json
@@ -758,14 +758,14 @@ windowrule=isnamedscratchpad:1,width:1280,height:800,appid:st-yazi
 
 
 ## Ipc
-you can use `mmsg` command to send ipc message to control maomao or get message from maomao.
+you can use `mmsg` command to send ipc message to control mango or get message from mango.
 example:
 ```bash
-# get message from maomao
+# get message from mango
 mmsg -g
 # reload config
 mmsg -d reload_config
-# quit maomao
+# quit mango
 mmsg -d quit
 ```
 more details refer to [ipc](https://github.com/DreamMaoMao/mmsg)
@@ -787,7 +787,7 @@ wlr-randr
 wlr-randr  --output HEADLESS-1 --pos 1921,0  --scale 1 --custom-mode 1920x1080@60Hz
 ```
 
-You can connect to maomao's virtual monitor through some tools, allowing other devices to become your extended monitor.
+You can connect to mango's virtual monitor through some tools, allowing other devices to become your extended monitor.
 sucn as .[sunshine](https://github.com/LizardByte/Sunshine) and [moonlight](https://github.com/moonlight-stream/moonlight-android)
 
 
@@ -850,10 +850,10 @@ swaync &
 wlsunset -T 3501 -t 3500 &
 
 # wallpaper
-swaybg -i ~/.config/maomao/wallpaper/room.png &
+swaybg -i ~/.config/mango/wallpaper/room.png &
 
 # top bar
-waybar -c ~/.config/maomao/waybar/config -s ~/.config/maomao/waybar/style.css &
+waybar -c ~/.config/mango/waybar/config -s ~/.config/mango/waybar/style.css &
 
 # keep clipboard content
 wl-clip-persist --clipboard regular --reconnect-tries 0 &
