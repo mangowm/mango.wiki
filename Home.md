@@ -360,6 +360,7 @@ windowrule=Parameter:Values,Parameter:Values,appid:Values,title:Values
 | `scratchpad_height` | integer | 1-9999 | Height of window when it is in scratchpad |
 | `isglobal` | integer | 0,1 | Open as global winodw|
 | `isoverlay` | integer | 0,1 | Make it always in top layer|
+| `ignore_maximize` | integer | 0,1 | Don't set maximize state |
 | `isnosizehint` | integer | 0,1 | Don't use min size and max size for size hints|
 | `isunglobal` | integer | 0,1 | Open as unmanaged global window (for desktop pets or camerawindows) |
 | `isnamedscratchpad` | integer | 0,1 | 0: disable, 1: named scratchpad |
