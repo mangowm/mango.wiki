@@ -487,9 +487,9 @@ bind=Alt+code:133,code:24,killclient,
 | zoom | - | exchange with master window |
 | setlayout | layout_name (scroller) | Set specific layout |
 | switch_layout | - | Cycle through layouts |
-| view | tag_number | View specific tag |
-| tag | tag_number | Move window to tag |
-| toggletag | tag_number (1-9) | Toggle tag on window |
+| view | tag_number (0-9,0 means all tags) | View specific tag |
+| tag | tag_number (1-9) | Move window to tag |
+| toggletag | tag_number (0-9,0 means all tags) | Toggle tag on window |
 | toggleview | tag_number (1-9) | Toggle tag view |
 | focusmon | left/right/up/down/[monitorName] | Focus monitor,monitorName is monitor name string |
 | tagmon | left/right/up/down/[monitorName],[keeptag] | Move window to monitor, keeptag is 0 or 1 |
