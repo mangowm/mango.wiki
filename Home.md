@@ -356,6 +356,7 @@ windowrule=Parameter:Values,Parameter:Values,appid:Values,title:Values
 | `noswallow` | integer | 0,1 | The window will not replace the isterm window  |
 | `globalkeybinding` | string | [mod scombination][-][key] | Global keybinding (only works for wayland apps) |
 | `isopensilent` | integer | 0,1 | Open without focus |
+| `istagsilent` | integer | 0,1 | Dont focus if client is not in current view tag |
 | `scratchpad_width` | integer | 1-9999 | Width of window when it is in scratchpad |
 | `scratchpad_height` | integer | 1-9999 | Height of window when it is in scratchpad |
 | `isglobal` | integer | 0,1 | Open as global winodw|
