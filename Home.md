@@ -617,10 +617,10 @@ env=GLFW_IM_MODULE,ibus
 
 ## Waybar for mango
 
-- you can also use the dwl moudle in waybar to show tags and window title
+- 1.you can also use the dwl moudle in waybar to show tags and window title
   refer to waybar wiki: [dwl-module](https://github.com/Alexays/Waybar/wiki/Module:-Dwl)
 
-- You can find my sample config here
+- you can also use [workspace module](https://github.com/Alexays/Waybar/wiki/Module:-Workspaces) to replace dwl-tag module.
 
 [waybar rice for mango](https://github.com/DreamMaoMao/waybar-config)
 
