@@ -498,6 +498,7 @@ bind=Alt+code:133,code:24,killclient,
 | togglegaps | - | Toggle gaps |
 | smartmovewin | left/right/up/down | Move window by auto distance |
 | smartresizewin | left/right/up/down | Resize window by auto size |
+| centerwin | - | Move window to center |
 | movewin | (x,y) (+10,-10)/(10,10) | Move window |
 | resizewin | (width,height) (+10,-10)/(10,10) | Resize window |
 | create_virtual_output | - | create a virutal monitor |
