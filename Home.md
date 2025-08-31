@@ -460,7 +460,8 @@ bind=Alt+code:133,code:24,killclient,
 | Command | Parameters | Description |
 |---------|------------|-------------|
 | reload_config | - | Reload configuration file |
-| spawn | command | Execute shell command |
+| spawn | command | Execute command directly |
+| spawn_shell | command | Execute command in shell|
 | spawn_on_empty | command,tagnumber | Open command on empty tag,if not empty, focus it |
 | quit | - | Quit window manager |
 | killclient | - | Close focused window |
