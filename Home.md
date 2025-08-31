@@ -622,20 +622,92 @@ env=GLFW_IM_MODULE,ibus
 - 1.you can also use the dwl moudle in waybar to show tags and window title
   refer to waybar wiki: [dwl-module](https://github.com/Alexays/Waybar/wiki/Module:-Dwl)
 
-- you can also use [workspace module](https://github.com/Alexays/Waybar/wiki/Module:-Workspaces) to replace dwl-tag module.
+- you can also use [workspace module](https://github.com/Alexays/Waybar/wiki/Module:-Workspaces) to replace dwl-tag module.(suggest,need waybar > 0.14.0)
 
 [waybar rice for mango](https://github.com/DreamMaoMao/waybar-config)
 
 ### config
 ```json
-"modules-left": ["dwl/tags","dwl/window"],
-"dwl/tags": {
-    "num-tags":9,
+"modules-left": [
+    "ext/workspaces",
+    // "dwl/tags",
+    "dwl/window"
+],
+  "ext/workspaces": {
+    "format": "{icon}",
+    "ignore-hidden": true,
+    "on-click": "activate",
+    "sort-by-id": true,
+  },
+// "dwl/tags": {
+//     "num-tags":9,
+// },
+"dwl/window": {
+    "format": "[{layout}]{title}"
 },
 
 ```
 ### style.css
 ```css
+#workspaces {
+  border-radius: 4px;
+  border-width: 2px;
+  border-style: solid;
+  border-color: #c9b890;
+  margin-left: 4px;
+  padding-left: 10px;
+  padding-right: 6px;
+  background: rgba(40, 40, 40, 0.76);
+
+}
+
+#workspaces button {
+  border: none;
+  background: none;
+  box-shadow: inherit;
+  text-shadow: inherit;
+  color: #ddca9e;
+  padding: 1px;
+  padding-left: 1px;
+  padding-right: 1px;
+  margin-right: 2px;
+  margin-left: 2px;
+}
+
+#workspaces button.hidden {
+  color: #9e906f;
+
+  background-color: transparent;
+}
+
+#workspaces button.visible {
+  color: #ddca9e;
+}
+
+#workspaces button:hover {
+  color: #d79921;
+}
+
+#workspaces button.active {
+  background-color: #ddca9e;
+  color: #282828;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  padding-top: 1px;
+  padding-bottom: 0px;
+  border-radius: 3px;
+}
+
+#workspaces button.urgent {
+  background-color: #ef5e5e;
+  color: #282828;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  padding-top: 1px;
+  padding-bottom: 0px;
+  border-radius: 3px;
+}
+
 #tags {
   background-color: transparent;
 }
@@ -675,16 +747,6 @@ env=GLFW_IM_MODULE,ibus
   color: rgb(63, 37, 5);
 }
 
-window#waybar.empty #window {
-  background-color: transparent;
-  color: transparent;
-  border-bottom: none;
-  box-shadow: none;
-  padding-right: 0px;
-  padding-left: 0px;
-  margin-left: 0px;
-  margin-right: 0px;
-}
 ```
 
 ## Custom animation
