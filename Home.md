@@ -629,8 +629,8 @@ env=GLFW_IM_MODULE,ibus
 ### config
 ```json
 "modules-left": [
-    "ext/workspaces",
-    // "dwl/tags",
+    // "ext/workspaces",
+    "dwl/tags",
     "dwl/window"
 ],
   "ext/workspaces": {
@@ -639,12 +639,12 @@ env=GLFW_IM_MODULE,ibus
     "on-click": "activate",
     "sort-by-id": true,
   },
-// "dwl/tags": {
-//     "num-tags":9,
-// },
-"dwl/window": {
-    "format": "[{layout}]{title}"
-},
+  "dwl/tags": {
+      "num-tags":9,
+  },
+  "dwl/window": {
+      "format": "[{layout}]{title}"
+  },
 
 ```
 ### style.css
