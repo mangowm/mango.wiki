@@ -506,7 +506,8 @@ bind=Alt+code:133,code:24,killclient,
 | destroy_all_virtual_output | - | destroy all virutal monitors|
 | increase_proportion | float number (-1 -> 1)  | change scroller window proportion|
 | switch_keyboard_layout | -  | switch keyboard layout |
- 
+| toggle_trackpad_enable | - | Toggle trackpad enable(change the default state of global option `disable_trackpad`) |
+
 ## Reload Config Bind
 
 ```conf
