@@ -191,9 +191,6 @@ When you are in overview mode, you can use the right mouse button to close a win
 
 
 ## Trackpad Settings & Mouse Settings
-- notice
-These settings do not support hotloading, you will need to restart mango for them to apply.
-
 | Setting | Type | Default | Description |
 |---------|------|---------|-------------|
 | `disable_trackpad` | integer | 0 | (0 or 1) Disable trackpad |
