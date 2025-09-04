@@ -126,7 +126,7 @@ like `MANGOCONFIG=/home/xxx/mango`
 | `scroller_default_proportion` | float | 0.8 | Default scroller proportion for window width |
 | `scroller_focus_center` | integer | 0 | Always make focus window in scroller (0-disable, 1-enable) |
 | `scroller_prefer_center` | integer | 0 | If the last focused window is inside the monitor, don't make the focused window centered, if not , then make the focused window center (0-disable, 1-enable) |
-| `edge_scroller_pointer_focus` | integer | 0 | if window not completely in the monitor dont focus it by pointer (0-disable, 1-enable) |
+| `edge_scroller_pointer_focus` | integer | 1 | if window not completely in the monitor,still focus it by pointer motion (0-disable, 1-enable) |
 | `scroller_default_proportion_single` | float | 1.0 | Default proportion of scroller window when there is only a single window in the current tag|
 | `scroller_proportion_preset` | string | 0.5,0.8,1.0 | Preset proportion of scroller window values for switch|
 
