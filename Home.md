@@ -561,6 +561,12 @@ axisbind=SUPER,DOWN,viewtoright_have_client
 
 Binds for lid fold toggle
 
+you need to disable system lidhandle in `/etc/systemd/logind.conf`
+
+```conf
+HandleLidSwitch=ignore
+HandleLidSwitchExternalPower=ignore
+HandleLidSwitchDocked=ignore
 ```
 switchbind=<FOLD_STATE>,<COMMAND>,<PARAMETERS>
 
