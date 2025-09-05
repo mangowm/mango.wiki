@@ -474,8 +474,8 @@ bind=Alt+code:133,code:24,killclient,
 | togglemaxmizescreen | - | Toggle maximize state |
 | togglefullscreen | - | Toggle fullscreen state |
 | togglefakefullscreen | - | Toggle fakefullscreen state |
-| minized | - | Minimize window |
-| restore_minized | - | Restore minimized window |
+| minimized | - | Minimize window |
+| restore_minimized | - | Restore minimized window |
 | toggle_render_border | - | Toggle whether to render border |
 | toggle_scratchpad | - | Toggle scratchpad |
 | toggle_name_scratchpad | (appid,title,width,height,cmd) (a,none,1,1,foot)/(none,b,1,1,foot) | Toggle scratchpad |
@@ -801,14 +801,14 @@ gsettings set org.gnome.desktop.interface text-scaling-factor 1.4
 ### sway like scratchpad
 ```conf
 # put a window in scratchpad link
-bind=SUPER,i,minized,
+bind=SUPER,i,minimized,
 
 # Go through all the bookmarks
 bind=ALT,z,toggle_scratchpad
 
 # move out a window from scratchpad link
 # you can also you togglefloating move out
-bind=SUPER+SHIFT,I,restore_minized
+bind=SUPER+SHIFT,I,restore_minimized
 
 ```
 
