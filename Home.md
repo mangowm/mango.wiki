@@ -24,6 +24,7 @@
 - [Reload Config Bind](#reload-config-bind)
 - [Mouse Bindings](#mouse-bindings)
 - [Axis Bindings](#axis-bindings)
+- [Switch Bindings](#switch-bindings)
 - [Gesture Bindings](#gesture-bindings)
 - [Keyboard layout and IME](#keyboard-layout-and-ime)
   - [ime env for fcitx5](#ime-env-for-fcitx5)
@@ -553,6 +554,25 @@ axisbind=<MODIFIERS>,<AXIS_DIRECTION>,<COMMAND>,<PARAMETERS>
 ```conf
 axisbind=SUPER,UP,viewtoleft_have_client
 axisbind=SUPER,DOWN,viewtoright_have_client
+```
+
+
+##  Switch Bindings
+
+Binds for lid fold toggle
+
+```
+switchbind=<FOLD_STATE>,<COMMAND>,<PARAMETERS>
+
+```
+
+- `<FOLD_STATE>`: fold/unfold
+- `<COMMAND>`: The action to execute
+- `<PARAMETERS>`: Optional parameters for the command
+
+```conf
+switchbind=fold,spawn,swaylock -f -c 000000
+switchbind=unfold,spawn,wlr-dpms on
 ```
 
 ## Gesture Bindings
