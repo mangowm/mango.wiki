@@ -349,15 +349,13 @@ windowrule=Parameter:Values,Parameter:Values,appid:Values,title:Values
 | `monitor` | string | Any | Assign to monitor by monitor name |
 | `offsetx` | integer | -100-100 | X offset from center (%) |
 | `offsety` | integer | -100-100 | Y offset from center (%) |
-| `width` | integer | 0-9999 | Window width |
-| `height` | integer | 0-9999 | Window height |
+| `width` | integer | 0-9999 | Window width when it becomes a floating window |
+| `height` | integer | 0-9999 | Window height when it becomes a floating window |
 | `isterm` | integer | 0,1 | A new gui window will replace the isterm window when it is opened |
 | `noswallow` | integer | 0,1 | The window will not replace the isterm window  |
 | `globalkeybinding` | string | [mod scombination][-][key] | Global keybinding (only works for wayland apps) |
 | `isopensilent` | integer | 0,1 | Open without focus |
 | `istagsilent` | integer | 0,1 | Dont focus if client is not in current view tag |
-| `scratchpad_width` | integer | 1-9999 | Width of window when it is in scratchpad |
-| `scratchpad_height` | integer | 1-9999 | Height of window when it is in scratchpad |
 | `isglobal` | integer | 0,1 | Open as global winodw|
 | `isoverlay` | integer | 0,1 | Make it always in top layer|
 | `ignore_maximize` | integer | 0,1 | Don't set maximize state |
