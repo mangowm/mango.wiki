@@ -998,16 +998,16 @@ bind=ctrl+super,k,increase_proportion,-0.1
 ```
 
 - how to use pipe in spawn
-you can use `spawn_shell` to run a command in shell
+ >you can use `spawn_shell` to run a command in shell
 
 - why blur show the wallpaper in background
-you can use `blur_optimized` to disable it but will consume more gpu
+ >you can use `blur_optimized` to disable it but will consume more gpu
 
 - Certain key combinations do not work on certain keyboard layouts
-you can use keycode to bind it,like `code:24` to replace `q`
+ >you can use keycode to bind it,like `code:24` to replace `q`
 
 
 - How do I arrange tiles with my mouse
-you can use `drag_tile_to_tile` to enalbe it.
+ >you can use `drag_tile_to_tile` to enalbe it.
 
 
