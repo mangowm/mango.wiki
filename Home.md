@@ -984,7 +984,7 @@ env=QT_WAYLAND_FORCE_DPI,140
 ```
 ## Question and Answer(High-frequency)
 - how to resize tile window
-you can change the layout ratio to resize tile window
+ >you can change the layout ratio to resize tile window
 ```conf
 # change master fact for tile,spiral,deck,dwindle
 bind=ALT+SUPER,h,setmfact,-0.05
