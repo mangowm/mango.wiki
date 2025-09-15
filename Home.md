@@ -297,7 +297,7 @@ tagrule=id:Values,monitor_name:eDP-1,Parameter:Values,Parameter:Values
 
 | Parameter | Type | Values | Description |
 |-----------|------|--------|-------------|
-| `id` | integer | 1-9 | Match by tags id |
+| `id` | integer | 0-9 | Match by tags id,0 means ~0 tag |
 | `monitor_name` | string | monitor name | Match by monitor name |
 | `layout_name` | string | layout name | Layout name to set |
 | `no_render_border` | integer | 0 or 1 | diable render border |
