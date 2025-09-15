@@ -43,6 +43,7 @@
 - [clipboard](#clipboard)
 - [file picker(file selector)](#file-pickerfile-selector)
 - [some config I suggest.](#some-config-i-suggest)
+- [Question and Answer(High-frequency)](#question-and-answerhigh-frequency)
 
 
 ## Config path
@@ -981,3 +982,32 @@ env=QT_AUTO_SCREEN_SCALE_FACTOR,1
 env=QT_QPA_PLATFORM,Wayland;xcb
 env=QT_WAYLAND_FORCE_DPI,140
 ```
+## Question and Answer(High-frequency)
+- how to resize tile window
+you can change the layout ratio to resize tile window
+```conf
+# change master fact for tile,spiral,deck,dwindle
+bind=ALT+SUPER,h,setmfact,-0.05
+bind=ALT+SUPER,l,setmfact,+0.05
+# change sub master fact for dwindle,spiral
+bind=ALT+SUPER,k,setsmfact,-0.05
+bind=ALT+SUPER,j,setsmfact,+0.05
+# change scroller proportion
+bind=ctrl+super,j,increase_proportion,0.1
+bind=ctrl+super,k,increase_proportion,-0.1
+```
+
+- how to use pipe in spawn
+you can use `spawn_shell` to run a command in shell
+
+- why blur show the wallpaper in background
+you can use `blur_optimized` to disable it but will consume more gpu
+
+- Certain key combinations do not work on certain keyboard layouts
+you can use keycode to bind it,like `code:24` to replace `q`
+
+
+- How do I arrange tiles with my mouse
+you can use `drag_tile_to_tile` to enalbe it.
+
+
