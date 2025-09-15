@@ -174,7 +174,8 @@ When you are in overview mode, you can use the right mouse button to close a win
 | `sloppyfocus` | integer | 1 | (0 or 1) Focus follow mouse move |
 | `warpcursor` | integer | 1 | (0 or 1) Cursor warping when focus change|
 | `focus_cross_monitor` | integer | 0 | (0 or 1) Focus across monitors |
-| `focus_cross_tag` | integer | 1 |(0 or 1)  Focus across tags |
+| `focus_cross_tag` | integer | 0 |(0 or 1)  Focus across tags |
+| `view_current_to_back` | integer | 1 |(0 or 1)  View current tag will auto back to prev view tag |
 | `enable_floating_snap` | integer | 0 |(0 or 1) Enable floating window snap |
 | `snap_distance` | integer | 30 |(0 - 9999) The max distance to trigger  floating window snap |
 | `cursor_size` | integer | 24 |(0 - 9999) Set cursor size (need relogin to apply) |
