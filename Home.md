@@ -169,6 +169,7 @@ When you are in overview mode, you can use the right mouse button to close a win
 |---------|------|---------|-------------|
 | `xwayland_persistence` | integer | 1 | (0 or 1) Enable xwayland persistence (needs a relogin to take effect) |
 | `syncobj_enable` | integer | 0 | (0 or 1) Enable drm_syncobj (needs a relogin to take effect) |
+| `adaptive_sync` | integer | 0 | (0 or 1) Enable variable refresh rate |
 | `axis_bind_apply_timeout` | integer | 100 | Detect the intervals of consecutive scroll for axisbind |
 | `focus_on_activate` | integer | 1 | (0 or 1) Focus window when window send activate event (0-disable, 1-enable) |
 | `inhibit_regardless_of_visibility` | integer | 0 | (0 or 1) Invisible clients can also trigger idle inhibit |
