@@ -489,8 +489,14 @@ bind=Alt+code:133,code:24,killclient,
 | zoom | - | exchange with master window |
 | setlayout | layout_name (scroller) | Set specific layout |
 | switch_layout | - | Cycle through layouts |
-| view | tag_number (-1,0,1-9) | View specific tag(0 means view all tags,-1 means view prev tagset),view current tag will auto back to prev view tag |
-| tag | tag_number (1-9) | Move window to tag |
+| view                     | tag_number: [-1,0,1-9] [, synctag(0,1)] | View specific tag (0=view all tags, -1=view previous tagset); synctag:tag action syncs to all monitors (0=no,1=yes); viewing current tag auto-returns to previous view |
+| tag                      | tag_number: [1-9] [, synctag(0,1)]      | Move window to specified tag; synctag:tag action syncs to all monitors (0=no,1=yes)                                |
+| viewtoleft               | [synctag(0,1)]                          | View tag to the left; synctag:tag action syncs to all monitors (0=no,1=yes)                                        |
+| viewtoright              | [synctag(0,1)]                          | View tag to the right; synctag:tag action syncs to all monitors (0=no,1=yes)                                       |
+| viewtoleft_have_client   | [synctag(0,1)]                          | View left tag and focus client if present; synctag:tag action syncs to all monitors (0=no,1=yes)                   |
+| viewtoright_have_client  | [synctag(0,1)]                          | View right tag and focus client if present; synctag:tag action syncs to all monitors (0=no,1=yes)                  |
+| tagtoleft                | [synctag(0,1)]                          | Move window to left tag; synctag:tag action syncs to all monitors (0=no,1=yes)                                     |
+| tagtoright               | [synctag(0,1)]                          | Move window to right tag; synctag:tag action syncs to all monitors (0=no,1=yes)                                    |
 | toggletag | tag_number (0-9,0 means all tags) | Toggle tag on window |
 | toggleview | tag_number (1-9) | Toggle tag view |
 | focusmon | left/right/up/down/[monitorName] | Focus monitor,monitorName is monitor name string |
