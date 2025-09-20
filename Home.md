@@ -176,6 +176,7 @@ When you are in overview mode, you can use the right mouse button to close a win
 | `sloppyfocus` | integer | 1 | (0 or 1) Focus follow mouse move |
 | `warpcursor` | integer | 1 | (0 or 1) Cursor warping when focus change|
 | `focus_cross_monitor` | integer | 0 | (0 or 1) Focus across monitors |
+| `exchange_cross_monitor` | integer | 0 | (0 or 1) exchange two clients across monitors |
 | `focus_cross_tag` | integer | 0 |(0 or 1)  Focus across tags |
 | `view_current_to_back` | integer | 1 |(0 or 1)  View current tag will auto back to prev view tag |
 | `enable_floating_snap` | integer | 0 |(0 or 1) Enable floating window snap |
@@ -489,7 +490,7 @@ bind=Alt+code:133,code:24,killclient,
 | zoom | - | exchange with master window |
 | setlayout | layout_name (scroller) | Set specific layout |
 | switch_layout | - | Cycle through layouts |
-| view                     | tag_number: [-1,0,1-9] [, synctag(0,1)] | View specific tag (0=view all tags, -1=view previous tagset); synctag:tag action syncs to all monitors (0=no,1=yes); viewing current tag auto-returns to previous view |
+| view                     | tag_number: [-1,0,1-9] [, synctag(0,1)] | View specific tag (0=view all tags, -1=view previous tagset); synctag:tag action syncs to all monitors (0=no,1=yes) |
 | tag                      | tag_number: [1-9] [, synctag(0,1)]      | Move window to specified tag; synctag:tag action syncs to all monitors (0=no,1=yes)                                |
 | viewtoleft               | [synctag(0,1)]                          | View tag to the left; synctag:tag action syncs to all monitors (0=no,1=yes)                                        |
 | viewtoright              | [synctag(0,1)]                          | View tag to the right; synctag:tag action syncs to all monitors (0=no,1=yes)                                       |
