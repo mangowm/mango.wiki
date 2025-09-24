@@ -177,6 +177,7 @@ When you are in overview mode, you can use the right mouse button to close a win
 | `warpcursor` | integer | 1 | (0 or 1) Cursor warping when focus change|
 | `focus_cross_monitor` | integer | 0 | (0 or 1) Focus across monitors |
 | `exchange_cross_monitor` | integer | 0 | (0 or 1) exchange two clients across monitors |
+| `scratchpad_cross_monitor` | integer | 0 | (0 or 1) all monitors have the same scratchpad |
 | `focus_cross_tag` | integer | 0 |(0 or 1)  Focus across tags |
 | `view_current_to_back` | integer | 1 |(0 or 1)  View current tag will auto back to prev view tag |
 | `enable_floating_snap` | integer | 0 |(0 or 1) Enable floating window snap |
