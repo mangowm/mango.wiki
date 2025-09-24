@@ -456,11 +456,7 @@ bind=ALT,code:24,killclient,
 bind=code:64,code:24,killclient,
 bind=code:64+code:133,code:24,killclient,
 bind=Alt+code:133,code:24,killclient,
-
-bind=none,XF86AudioRaiseVolume,spawn,~/.config/mango/scripts/volume.sh up
-bind=none,XF86AudioLowerVolume,spawn,~/.config/mango/scripts/volume.sh down
-bind=none,XF86MonBrightnessUp,spawn,~/.config/mango/scripts/brightness.sh up
-bind=none,XF86MonBrightnessDown,spawn,~/.config/mango/scripts/brightness.sh down
+bind=NONE,XF86MonBrightnessUp,spawn,brightnessctl set +5%
 ```
 
 ### Available Commands
