@@ -450,10 +450,17 @@ The modifier and key can use keycode to replace.
 - using a keycode bind will ensure that the key bindings are consistent when you switch between different layouts.
 
 ```conf
+bind=ALT,q,killclient,
+bind=ALT+ctrl,Q,killclient,
 bind=ALT,code:24,killclient,
 bind=code:64,code:24,killclient,
 bind=code:64+code:133,code:24,killclient,
 bind=Alt+code:133,code:24,killclient,
+
+bind=none,XF86AudioRaiseVolume,spawn,~/.config/mango/scripts/volume.sh up
+bind=none,XF86AudioLowerVolume,spawn,~/.config/mango/scripts/volume.sh down
+bind=none,XF86MonBrightnessUp,spawn,~/.config/mango/scripts/brightness.sh up
+bind=none,XF86MonBrightnessDown,spawn,~/.config/mango/scripts/brightness.sh down
 ```
 
 ### Available Commands
