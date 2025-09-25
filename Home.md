@@ -14,6 +14,7 @@
 - [Appearance Settings](#appearance-settings)
 - [Tag Rules](#tag-rules)
   - [support layout\_name](#support-layout_name)
+  - [example](#example)
 - [Layer Rules](#layer-rules)
 - [Window Rules](#window-rules)
 - [Monitor Rules](#monitor-rules)
@@ -304,6 +305,27 @@ tagrule=id:Values,monitor_name:eDP-1,Parameter:Values,Parameter:Values
 | `monitor_name` | string | monitor name | Match by monitor name |
 | `layout_name` | string | layout name | Layout name to set |
 | `no_render_border` | integer | 0 or 1 | diable render border |
+| `no_hide` | integer | 0,1 | not hide even if the tag is empty |
+
+
+### example
+- persistent tag(1-4)
+maomao config:
+```conf
+tagrule=id:1,layout_name:tile,no_hide:1
+tagrule=id:2,layout_name:tile,no_hide:1
+tagrule=id:3,layout_name:tile,no_hide:1
+tagrule=id:4,layout_name:tile,no_hide:1
+```
+waybar config:
+```json
+"ext/workspaces": {
+  "format": "{icon}",
+  "ignore-hidden": true,
+  "on-click": "activate",
+  "sort-by-id": true,
+},
+```
 
 ## Layer Rules
 - you can set all parameters in one line
