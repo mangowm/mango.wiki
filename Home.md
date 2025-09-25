@@ -312,10 +312,10 @@ tagrule=id:Values,monitor_name:eDP-1,Parameter:Values,Parameter:Values
 - persistent tag(1-4)
 maomao config:
 ```conf
-tagrule=id:1,layout_name:tile,no_hide:1
-tagrule=id:2,layout_name:tile,no_hide:1
-tagrule=id:3,layout_name:tile,no_hide:1
-tagrule=id:4,layout_name:tile,no_hide:1
+tagrule=id:1,no_hide:1
+tagrule=id:2,no_hide:1
+tagrule=id:3,monitor_name:eDP-1,no_hide:1
+tagrule=id:4,monitor_name:eDP-1,no_hide:1
 ```
 waybar config:
 ```json
