@@ -504,6 +504,7 @@ bind=NONE,XF86MonBrightnessUp,spawn,brightnessctl set +5%
 | tagtoright               | [synctag(0,1)]                          | Move window to right tag; synctag:tag action syncs to all monitors (0=no,1=yes)                                    |
 | toggletag | tag_number (0-9,0 means all tags) | Toggle tag on window |
 | toggleview | tag_number (1-9) | Toggle tag view |
+| comboview | tag_number (1-9) | view multi tags that is press in the same time |
 | focusmon | left/right/up/down/[monitorName] | Focus monitor,monitorName is monitor name string |
 | tagmon | left/right/up/down/[monitorName],[keeptag] | Move window to monitor, keeptag is 0 or 1 |
 | incgaps | +/-value (+10)/(-10) | Adjust gap size |
