@@ -290,10 +290,10 @@ tagrule=id:Values,monitor_name:eDP-1,Parameter:Values,Parameter:Values
   - dwindle
   - spiral
   - deck
+  - center_tile
 - vertical layout
   - vertical_tile
   - vertical_scroller
-  - vertical_monocle
   - vertical_grid
   - vertical_dwindle
   - vertical_spiral
