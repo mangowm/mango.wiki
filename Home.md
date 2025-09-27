@@ -143,7 +143,7 @@ like `MANGOCONFIG=/home/xxx/mango`
 | `smartgaps` | integer | 0 | Enable smart gaps (0-disable, 1-enable) |
 | `default_smfact` | float | 0.5 | first slave window size fact,only works for the spiral/dwindle layouts |
 | `center_master_overspread` | integer | 0 | Center master window overspread whole screen,only works for center_tile layout |
-| `center_when_single_slave` | integer | 1| Center master window when there is only one slave window |
+| `center_when_single_slave` | integer | 1| Center master window when there is only one slave window,only works for center_tile layout |
 
 
 ## Overview Settings
