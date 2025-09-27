@@ -141,7 +141,8 @@ like `MANGOCONFIG=/home/xxx/mango`
 | `default_mfact` | float | 0.55 | Default master area factor |
 | `default_nmaster` | integer | 1 | Default number of master windows |
 | `smartgaps` | integer | 0 | Enable smart gaps (0-disable, 1-enable) |
-| `default_smfact` | float | 0.5 | Only works for the spiral/dwindle layouts |
+| `default_smfact` | float | 0.5 | first slave window size fact,only works for the spiral/dwindle layouts |
+| `center_master_overspread` | integer | 1 | Center master window overspread whole screen,only works for center_tile layout |
 
 
 ## Overview Settings
