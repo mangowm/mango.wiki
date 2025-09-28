@@ -498,6 +498,7 @@ bind=NONE,XF86MonBrightnessUp,spawn,brightnessctl set +5%
 | focusstack | next/prev | Focus next/prev window in stack |
 | focusdir | left/right/up/down | Focus window in direction |
 | exchange_client | left/right/up/down | Swap window position |
+| exchange_stack_client | next/prev | Exchange window position in stack |
 | toggleglobal | - | Toggle window global state |
 | toggleoverview | - | Toggle overview mode |
 | togglefloating | - | Toggle floating state |
