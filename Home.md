@@ -35,7 +35,7 @@
 - [Custom animation](#custom-animation)
 - [More Monitor Settings](#more-monitor-settings)
 - [Screen Scale](#screen-scale)
-  - [not use global scale](#not-use-global-scale)
+  - [not use global scale(recommended)](#not-use-global-scalerecommended)
   - [use extern xwayland](#use-extern-xwayland)
 - [Scratchpad](#scratchpad)
   - [sway like scratchpad](#sway-like-scratchpad)
@@ -841,7 +841,7 @@ yay -S wlr-dpms
 ```
 
 ## Screen Scale
-### not use global scale
+### not use global scale(recommended)
 - If you do not use xwayland apps, you can just use monitor rule or wlr-randr to set a global 
 monitor scale.
 
