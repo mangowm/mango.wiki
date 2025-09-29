@@ -865,7 +865,7 @@ gsettings set org.gnome.desktop.interface text-scaling-factor 1.4
 ```
 
 ### use extern xwayland
-use xwayland-satellite will make the xwayland app not be affected by the global scale. for example, set `1.4` factor for all apps.
+use (xwayland-satellite)[https://github.com/Supreeeme/xwayland-satellite] will make the xwayland app not be affected by the global scale. for example, set `1.4` factor for all apps.
 
 - 1.install xwayland-satellite
 ```bash
