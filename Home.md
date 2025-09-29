@@ -36,7 +36,6 @@
 - [More Monitor Settings](#more-monitor-settings)
 - [Screen Scale](#screen-scale)
   - [not use global scale(recommended)](#not-use-global-scalerecommended)
-  - [use extern xwayland](#use-extern-xwayland)
 - [Scratchpad](#scratchpad)
   - [sway like scratchpad](#sway-like-scratchpad)
   - [Named Scratchpad](#named-scratchpad)
@@ -862,22 +861,6 @@ In autostart.
 ```sh
 echo "Xft.dpi: 140" | xrdb -merge
 gsettings set org.gnome.desktop.interface text-scaling-factor 1.4
-```
-
-### use extern xwayland
-use (xwayland-satellite)[https://github.com/Supreeeme/xwayland-satellite] will make the xwayland app not be affected by the global scale. for example, set `1.4` factor for all apps.
-
-- 1.install xwayland-satellite
-```bash
-yay -S xwayland-satellite
-```
-
-- 2.edit config.conf option
-```conf
-# default is 1, you need to set it to 0
-xwayland_persistence=0
-env=DISPLAY,:11
-monitorrule=eDP-1,0.55,1,scroller,0,1.4,0,0,1920,1080,60
 ```
 
 - 3.edit autostart.sh
