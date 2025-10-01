@@ -693,14 +693,15 @@ env=GLFW_IM_MODULE,ibus
 ### config
 ```json
 "modules-left": [
-    // "ext/workspaces",
-    "dwl/tags",
+    "ext/workspaces",
+    // "dwl/tags",
     "dwl/window"
 ],
   "ext/workspaces": {
     "format": "{icon}",
     "ignore-hidden": true,
     "on-click": "activate",
+    "on-click-right": "deactivate",
     "sort-by-id": true,
   },
   "dwl/tags": {
