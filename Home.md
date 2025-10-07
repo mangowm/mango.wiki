@@ -22,7 +22,7 @@
 - [Exec setting](#exec-setting)
 - [Key Bindings](#key-bindings)
   - [foramt](#foramt)
-  - [key mode](#key-mode)
+  - [Key mode](#key-mode)
   - [Available Commands](#available-commands)
 - [Reload Config Bind](#reload-config-bind)
 - [Mouse Bindings](#mouse-bindings)
@@ -488,18 +488,26 @@ bind=Alt+code:133,code:24,killclient,
 bind=NONE,XF86MonBrightnessUp,spawn,brightnessctl set +5%
 ```
 
-### key mode
+### Key mode
 Divide the keys into different modes.
-default is `default`
+
+- 1. set keymode before bind, then the bind will apply to the keymode
+- 2. if no keymode set before bind, default keymode is `default`
+- 3. `common` keymode will be apply to all binds
 
 - example: bind to test mode.
 ```conf
-keymode=test
 
-bind=Super,f,setkeymode,default
-bind=alt,Return,spawn,foot
+keymode=common
+bind=Super,r,reload_config
 
 keymode=default
+bind=alt,Return,spawn,st
+bind=Super,f,setkeymode,test
+
+keymode=test
+bind=alt,Return,spawn,foot
+bind=Super,f,setkeymode,default
 ```
 you can use `setkeymode` to set keymode. and use `mmsg -b` to get the current keymode.
 
