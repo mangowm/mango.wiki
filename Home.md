@@ -21,6 +21,8 @@
 - [Env setting](#env-setting)
 - [Exec setting](#exec-setting)
 - [Key Bindings](#key-bindings)
+  - [foramt](#foramt)
+  - [key mode](#key-mode)
   - [Available Commands](#available-commands)
 - [Reload Config Bind](#reload-config-bind)
 - [Mouse Bindings](#mouse-bindings)
@@ -462,6 +464,7 @@ Here waybar will only run when mango is started for the first time, and reloadso
 
 ## Key Bindings
 
+### foramt
 The key binding format follows this pattern:
 ```conf
 bind=<MODIFIERS>,<KEY>,<COMMAND>,<PARAMETERS>
@@ -484,6 +487,21 @@ bind=code:64+code:133,code:24,killclient,
 bind=Alt+code:133,code:24,killclient,
 bind=NONE,XF86MonBrightnessUp,spawn,brightnessctl set +5%
 ```
+
+### key mode
+Divide the keys into different modes.
+default is `default`
+
+- example: bind to test mode.
+```conf
+keymode=test
+
+bind=Super,f,setkeymode,default
+bind=alt,Return,spawn,foot
+
+keymode=default
+```
+you can use `setkeymode` to set keymode. and use `mmsg -b` to get the current keymode.
 
 ### Available Commands
 
@@ -545,6 +563,8 @@ bind=NONE,XF86MonBrightnessUp,spawn,brightnessctl set +5%
 | increase_proportion | float number (-1 -> 1)  | change scroller window proportion|
 | switch_keyboard_layout | -  | switch keyboard layout |
 | toggle_trackpad_enable | - | Toggle trackpad enable(change the default state of global option `disable_trackpad`) |
+| setkeymode | keymode name (default) | Set keymode |
+
 
 ## Reload Config Bind
 
