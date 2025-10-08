@@ -572,6 +572,7 @@ you can use `setkeymode` to set keymode. and use `mmsg -b` to get the current ke
 | switch_keyboard_layout | -  | switch keyboard layout |
 | toggle_trackpad_enable | - | Toggle trackpad enable(change the default state of global option `disable_trackpad`) |
 | setkeymode | keymode name (default) | Set keymode |
+| setoption | key,value | Set config option temporarily without change config file|
 
 
 ## Reload Config Bind
