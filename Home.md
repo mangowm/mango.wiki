@@ -144,9 +144,8 @@ like `MANGOCONFIG=/home/xxx/mango`
 | `default_mfact` | float | 0.55 | Default master area factor |
 | `default_nmaster` | integer | 1 | Default number of master windows |
 | `smartgaps` | integer | 0 | Enable smart gaps (0-disable, 1-enable) |
-| `default_smfact` | float | 0.5 | first slave window size fact,only works for the spiral/dwindle layouts |
-| `center_master_overspread` | integer | 0 | Center master window overspread whole screen when there is no slave window,only works for center_tile layout |
-| `center_when_single_slave` | integer | 1| Center master window when there is only one slave window,only works for center_tile layout |
+| `center_master_overspread` | integer | 0 | Center master window overspread whole screen when there is no stack window,only works for center_tile layout |
+| `center_when_single_stack` | integer | 1| Center master window when there is only one stack window,only works for center_tile layout |
 
 
 ## Overview Settings
@@ -561,10 +560,10 @@ you can use `setkeymode` to set keymode. and use `mmsg -b` to get the current ke
 | tagmon | left/right/up/down/[monitorName],[keeptag] | Move window to monitor, keeptag is 0 or 1 |
 | incgaps | +/-value (+10)/(-10) | Adjust gap size |
 | togglegaps | - | Toggle gaps |
-| smartmovewin | left/right/up/down | Move window by auto distance |
-| smartresizewin | left/right/up/down | Resize window by auto size |
+| smartmovewin | left/right/up/down | Move float window by auto distance |
+| smartresizewin | left/right/up/down | Resize float window by auto size |
 | centerwin | - | Move window to center |
-| movewin | (x,y) (+10,-10)/(10,10) | Move window |
+| movewin | (x,y) (+10,-10)/(10,10) | Move float window |
 | resizewin | (width,height) (+10,-10)/(10,10) | Resize window |
 | create_virtual_output | - | create a virutal monitor |
 | destroy_all_virtual_output | - | destroy all virutal monitors|
