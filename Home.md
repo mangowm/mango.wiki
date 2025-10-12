@@ -400,6 +400,8 @@ windowrule=Parameter:Values,Parameter:Values,appid:Values,title:Values
 | `focused_opacity` | integer | 0,1 | Window focused opacity |
 | `unfocused_opacity` | integer | 0,1 | Window unfocused opacity |
 | `noblur` | integer | 0,1 | Window does not have blur effect |
+| `allow_csd` | integer | 0,1 | Allow client side decoration |
+| `force_tile_state` | integer | 0,1 | Force set window to tile state |
 
 
 ```conf
