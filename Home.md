@@ -926,6 +926,7 @@ The application you use needs to have the ability to set an appid or title, such
 
 
 ```conf
+# toggle_named_scratchpad,[appid],[title],[cmd]
 bind=alt,h,toggle_named_scratchpad,st-yazi,none,st -c st-yazi -e yazi
 windowrule=isnamedscratchpad:1,width:1280,height:800,appid:st-yazi
 
