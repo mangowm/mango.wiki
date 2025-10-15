@@ -295,6 +295,7 @@ tagrule=id:Values,monitor_name:eDP-1,Parameter:Values,Parameter:Values
   - spiral
   - deck
   - center_tile
+  - right_tile
 - vertical layout
   - vertical_tile
   - vertical_scroller
