@@ -945,7 +945,7 @@ mmsg -d reload_config
 # quit mango
 mmsg -d quit
 ```
-more details refer to [ipc](https://github.com/DreamMaoMao/mmsg)
+more details refer to [ipc](https://github.com/DreamMaoMao/mangowc/wiki/mango-ipc-(mmsg))
 
 ## Virtual Monitor
 
