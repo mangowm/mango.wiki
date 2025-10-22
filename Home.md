@@ -468,8 +468,11 @@ Here waybar will only run when mango is started for the first time, and reloadso
 
 ### foramt
 The key binding format follows this pattern:
+`bind` will auto convert keysym to keycode for compare.(This means it is compatible with all keyboard layouts, but the matching may not be precise enough.)
+
 ```conf
 bind=<MODIFIERS>,<KEY>,<COMMAND>,<PARAMETERS>
+bindsym=<MODIFIERS>,<KEY>,<COMMAND>,<PARAMETERS>
 ```
 - `<MODIFIERS>`: Comma-separated modifier keys (SUPER,CTRL,ALT,SHIFT,NONE),You can combine the keys with `+`, like `SUPER+CTRL+ALT`
 
@@ -478,7 +481,6 @@ bind=<MODIFIERS>,<KEY>,<COMMAND>,<PARAMETERS>
 - `<PARAMETERS>`: Optional parameters for the command
 
 The modifier and key can use keycode to replace.
-- using a keycode bind will ensure that the key bindings are consistent when you switch between different layouts.
 
 ```conf
 bind=ALT,q,killclient,
