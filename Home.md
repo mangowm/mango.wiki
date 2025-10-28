@@ -269,7 +269,7 @@ When you are in overview mode, you can use the right mouse button to close a win
 | `rootcolor` | hex | 0x201b14ff | Root window color |
 | `bordercolor` | hex | 0x444444ff | Border color |
 | `focuscolor` | hex | 0xad741fff | Focused window border color |
-| `maxmizescreencolor` | hex | 0x89aa61ff | Maximized screen color |
+| `maximizescreencolor` | hex | 0x89aa61ff | Maximized screen color |
 | `urgentcolor` | hex | 0xad401fff | Urgent window color |
 | `scratchpadcolor` | hex | 0x516c93ff | Scratchpad color |
 | `globalcolor` | hex | 0xb153a7ff | Global window color |
@@ -534,7 +534,7 @@ you can use `setkeymode` to set keymode. and use `mmsg -b` to get the current ke
 | toggleoverview | - | Toggle overview mode |
 | togglefloating | - | Toggle floating state |
 | toggleoverlay | - | Toggle overlay state |
-| togglemaxmizescreen | - | Toggle maximize state |
+| togglemaximizescreen | - | Toggle maximize state |
 | togglefullscreen | - | Toggle fullscreen state |
 | togglefakefullscreen | - | Toggle fakefullscreen state |
 | minimized | - | Minimize window |
@@ -604,7 +604,7 @@ and right and left button with `NONE` MODIFIERS  only work in overview mode.
 mousebind=SUPER,btn_left,moveresize,curmove
 mousebind=SUPER,btn_right,moveresize,curresize
 mousebind=SUPER+CTRL,btn_right,killclient
-mousebind=NONE,btn_middle,togglemaxmizescreen,0
+mousebind=NONE,btn_middle,togglemaximizescreen,0
 mousebind=NONE,btn_left,toggleoverview,-1
 mousebind=NONE,btn_right,killclient,0
 ```
