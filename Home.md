@@ -551,13 +551,15 @@ you can use `setkeymode` to set keymode. and use `mmsg -b` to get the current ke
 | setlayout | layout_name (scroller) | Set specific layout |
 | switch_layout | - | Cycle through layouts |
 | view                     | tag_number: [-1,0,1-9] [, synctag(0,1)] | View specific tag (0=view all tags, -1=view previous tagset); synctag:tag action syncs to all monitors (0=no,1=yes) |
-| tag                      | tag_number: [1-9] [, synctag(0,1)]      | Move window to specified tag; synctag:tag action syncs to all monitors (0=no,1=yes)                                |
 | viewtoleft               | [synctag(0,1)]                          | View tag to the left; synctag:tag action syncs to all monitors (0=no,1=yes)                                        |
 | viewtoright              | [synctag(0,1)]                          | View tag to the right; synctag:tag action syncs to all monitors (0=no,1=yes)                                       |
 | viewtoleft_have_client   | [synctag(0,1)]                          | View left tag and focus client if present; synctag:tag action syncs to all monitors (0=no,1=yes)                   |
 | viewtoright_have_client  | [synctag(0,1)]                          | View right tag and focus client if present; synctag:tag action syncs to all monitors (0=no,1=yes)                  |
+| viewcrossmon | tag_number,monitor_name  | view to specified tag of the specified monitor |
+| tag                      | tag_number: [1-9] [, synctag(0,1)]      | Move window to specified tag; synctag:tag action syncs to all monitors (0=no,1=yes)                                |
 | tagtoleft                | [synctag(0,1)]                          | Move window to left tag; synctag:tag action syncs to all monitors (0=no,1=yes)                                     |
 | tagtoright               | [synctag(0,1)]                          | Move window to right tag; synctag:tag action syncs to all monitors (0=no,1=yes)                                    |
+| tagcrossmon | tag_number,monitor_name  | Move window to specified tag of the specified monitor |
 | toggletag | tag_number (0-9,0 means all tags) | Toggle tag on window |
 | toggleview | tag_number (1-9) | Toggle tag view |
 | comboview | tag_number (1-9) | view multi tags that is press in the same time |
