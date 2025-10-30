@@ -579,7 +579,9 @@ you can use `setkeymode` to set keymode. and use `mmsg -b` to get the current ke
 | toggle_trackpad_enable | - | Toggle trackpad enable(change the default state of global option `disable_trackpad`) |
 | setkeymode | keymode name (default) | Set keymode |
 | setoption | key,value | Set config option temporarily without change config file|
-
+| disable_monitor | monitor_name | shutdown monitor |
+| enable_monitor | monitor_name | open monitor |
+| toggle_monitor | monitor_name | toggle monitor power|
 
 ## Reload Config Bind
 
