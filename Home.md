@@ -877,6 +877,25 @@ yay -S wlr-randr
 yay -S wlr-dpms
 ```
 
+- you can also use mmsg to trun on/off monitor
+```bash
+mmsg -d enable_monitor,eDP-1
+mmsg -d disable_monitor,eDP-1
+mmsg -d toggle_monitor,eDP-1
+```
+
+- It cannot be displayed correctly or just shows a black screen,you can try to use
+  another gpu to run mango.
+```bash
+# set one card
+WLR_DRM_DEVICES=/dev/dri/card1 mango
+
+# set multi card
+WLR_DRM_DEVICES=/dev/dri/card0:/dev/dri/card1 mango
+
+```
+
+
 ## Screen Scale
 ### not use global scale(recommended)
 - If you do not use xwayland apps, you can just use monitor rule or wlr-randr to set a global 
