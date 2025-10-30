@@ -30,6 +30,7 @@ mmsg [-o <output>] (-g | -w) [-Ootlcvmf] [-d <cmd>,<arg1>,<arg2>]
 | `-e`   | Get last layer name |
 | `-k`   | Get current keyboard layout |
 | `-b`   | Get current keybind mode |
+| `-A`   | Get scale factor of monitor |
 
 ## Use Cases
 
