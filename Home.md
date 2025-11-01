@@ -269,7 +269,7 @@ When you are in overview mode, you can use the right mouse button to close a win
 | `rootcolor` | hex | 0x201b14ff | Root window color |
 | `bordercolor` | hex | 0x444444ff | Border color |
 | `focuscolor` | hex | 0xad741fff | Focused window border color |
-| `maxmizescreencolor` | hex | 0x89aa61ff | Maximized screen color |
+| `maximizescreencolor` | hex | 0x89aa61ff | Maximized screen color |
 | `urgentcolor` | hex | 0xad401fff | Urgent window color |
 | `scratchpadcolor` | hex | 0x516c93ff | Scratchpad color |
 | `globalcolor` | hex | 0xb153a7ff | Global window color |
@@ -390,8 +390,9 @@ windowrule=Parameter:Values,Parameter:Values,appid:Values,title:Values
 | `istagsilent` | integer | 0,1 | Dont focus if client is not in current view tag |
 | `isglobal` | integer | 0,1 | Open as global winodw|
 | `isoverlay` | integer | 0,1 | Make it always in top layer|
-| `ignore_maximize` | integer | 0,1 | Don't set maximize state |
-| `ignore_minimize` | integer | 0,1 | Don't set minimize state |
+| `ignore_maximize` | integer | 0,1 (default 1) | Don't handle maximize request from client |
+| `ignore_minimize` | integer | 0,1  (default 1) | Don't handle minimize request from client |
+| `force_maximize` | integer | 0,1  (default 1) | the state of client default to maximized |
 | `isnosizehint` | integer | 0,1 | Don't use min size and max size for size hints|
 | `isunglobal` | integer | 0,1 | Open as unmanaged global window (for desktop pets or camerawindows) |
 | `isnamedscratchpad` | integer | 0,1 | 0: disable, 1: named scratchpad |
@@ -534,7 +535,7 @@ you can use `setkeymode` to set keymode. and use `mmsg -b` to get the current ke
 | toggleoverview | - | Toggle overview mode |
 | togglefloating | - | Toggle floating state |
 | toggleoverlay | - | Toggle overlay state |
-| togglemaxmizescreen | - | Toggle maximize state |
+| togglemaximizescreen | - | Toggle maximize state |
 | togglefullscreen | - | Toggle fullscreen state |
 | togglefakefullscreen | - | Toggle fakefullscreen state |
 | minimized | - | Minimize window |
@@ -551,13 +552,15 @@ you can use `setkeymode` to set keymode. and use `mmsg -b` to get the current ke
 | setlayout | layout_name (scroller) | Set specific layout |
 | switch_layout | - | Cycle through layouts |
 | view                     | tag_number: [-1,0,1-9] [, synctag(0,1)] | View specific tag (0=view all tags, -1=view previous tagset); synctag:tag action syncs to all monitors (0=no,1=yes) |
-| tag                      | tag_number: [1-9] [, synctag(0,1)]      | Move window to specified tag; synctag:tag action syncs to all monitors (0=no,1=yes)                                |
 | viewtoleft               | [synctag(0,1)]                          | View tag to the left; synctag:tag action syncs to all monitors (0=no,1=yes)                                        |
 | viewtoright              | [synctag(0,1)]                          | View tag to the right; synctag:tag action syncs to all monitors (0=no,1=yes)                                       |
 | viewtoleft_have_client   | [synctag(0,1)]                          | View left tag and focus client if present; synctag:tag action syncs to all monitors (0=no,1=yes)                   |
 | viewtoright_have_client  | [synctag(0,1)]                          | View right tag and focus client if present; synctag:tag action syncs to all monitors (0=no,1=yes)                  |
+| viewcrossmon | tag_number,monitor_name  | view to specified tag of the specified monitor |
+| tag                      | tag_number: [1-9] [, synctag(0,1)]      | Move window to specified tag; synctag:tag action syncs to all monitors (0=no,1=yes)                                |
 | tagtoleft                | [synctag(0,1)]                          | Move window to left tag; synctag:tag action syncs to all monitors (0=no,1=yes)                                     |
 | tagtoright               | [synctag(0,1)]                          | Move window to right tag; synctag:tag action syncs to all monitors (0=no,1=yes)                                    |
+| tagcrossmon | tag_number,monitor_name  | Move window to specified tag of the specified monitor |
 | toggletag | tag_number (0-9,0 means all tags) | Toggle tag on window |
 | toggleview | tag_number (1-9) | Toggle tag view |
 | comboview | tag_number (1-9) | view multi tags that is press in the same time |
@@ -576,7 +579,9 @@ you can use `setkeymode` to set keymode. and use `mmsg -b` to get the current ke
 | toggle_trackpad_enable | - | Toggle trackpad enable(change the default state of global option `disable_trackpad`) |
 | setkeymode | keymode name (default) | Set keymode |
 | setoption | key,value | Set config option temporarily without change config file|
-
+| disable_monitor | monitor_name | shutdown monitor |
+| enable_monitor | monitor_name | open monitor |
+| toggle_monitor | monitor_name | toggle monitor power|
 
 ## Reload Config Bind
 
@@ -603,7 +608,7 @@ and right and left button with `NONE` MODIFIERS  only work in overview mode.
 mousebind=SUPER,btn_left,moveresize,curmove
 mousebind=SUPER,btn_right,moveresize,curresize
 mousebind=SUPER+CTRL,btn_right,killclient
-mousebind=NONE,btn_middle,togglemaxmizescreen,0
+mousebind=NONE,btn_middle,togglemaximizescreen,0
 mousebind=NONE,btn_left,toggleoverview,-1
 mousebind=NONE,btn_right,killclient,0
 ```
@@ -864,6 +869,25 @@ yay -S wlr-randr
 ```bash
 yay -S wlr-dpms
 ```
+
+- you can also use mmsg to trun on/off monitor
+```bash
+mmsg -d enable_monitor,eDP-1
+mmsg -d disable_monitor,eDP-1
+mmsg -d toggle_monitor,eDP-1
+```
+
+- It cannot be displayed correctly or just shows a black screen,you can try to use
+  another gpu to run mango.
+```bash
+# set one card
+WLR_DRM_DEVICES=/dev/dri/card1 mango
+
+# set multi card
+WLR_DRM_DEVICES=/dev/dri/card0:/dev/dri/card1 mango
+
+```
+
 
 ## Screen Scale
 ### not use global scale(recommended)
