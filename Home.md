@@ -573,7 +573,6 @@ you can use `setkeymode` to set keymode. and use `mmsg -b` to get the current ke
 | create_virtual_output | - | create a virutal monitor |
 | destroy_all_virtual_output | - | destroy all virutal monitors|
 | increase_proportion | float number (-1 -> 1)  | change scroller window proportion|
-| switch_keyboard_layout | -  | switch keyboard layout |
 | toggle_trackpad_enable | - | Toggle trackpad enable(change the default state of global option `disable_trackpad`) |
 | setkeymode | keymode name (default) | Set keymode |
 | setoption | key,value | Set config option temporarily without change config file|
@@ -681,7 +680,7 @@ gesturebind=none,down,4,toggleovervie
 ```
 
 ## Keyboard layout and IME
-- only `xkb_rules_layout` support hot-reload, other options need to restart mango.
+- need restart mango to apply.
 
 | Setting | Type | Default | Description |
 |---------|------|---------|-------------|
@@ -693,16 +692,9 @@ gesturebind=none,down,4,toggleovervie
 
 - example
 ```conf
-xkb_rules_rules=xxx
-xkb_rules_model=xxx
-xkb_rules_layout=ru,us
-xkb_rules_variant=xxx
-xkb_rules_options=ctrl:nocaps
-```
-- you can switch layout like this
-```conf
-# code:28 ist `t`, use keycode will make keybind work in all layout
-bind=SUPER,code:28,switch_keyboard_layout 
+xkb_rules_layout=us,us
+xkb_rules_variant=dvorak,
+xkb_rules_options=grp:lalt_lshift_toggle
 ```
 
 ### ime env for fcitx5
