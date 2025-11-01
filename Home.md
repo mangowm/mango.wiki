@@ -119,10 +119,12 @@ like `MANGOCONFIG=/home/xxx/mango`
 | `animation_duration_open` | integer | 400 | Open animation duration (ms) |
 | `animation_duration_tag` | integer | 350 | Tag animation duration (ms) |
 | `animation_duration_close` | integer | 800 | Close animation duration (ms) |
+| `animation_duration_focus` | integer | 0 | Close animation duration (ms) |
 | `animation_curve_open` | string | 0.46,1.0,0.29,1 | Open animation bezier curve |
 | `animation_curve_move` | string | 0.46,1.0,0.29,1 | Move animation bezier curve |
 | `animation_curve_tag` | string | 0.46,1.0,0.29,1 | Tag animation bezier curve |
 | `animation_curve_close` | string | 0.08,0.92,0,1 | Close animation bezier curve |
+| `animation_curve_focus` | string | 0.46,1.0,0.29,1 | Focus change animation bezier curve |
 
 ## Scroller Layout Settings
 
