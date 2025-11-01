@@ -580,6 +580,7 @@ you can use `setkeymode` to set keymode. and use `mmsg -b` to get the current ke
 | increase_proportion | float number (-1 -> 1)  | change scroller window proportion|
 | toggle_trackpad_enable | - | Toggle trackpad enable(change the default state of global option `disable_trackpad`) |
 | setkeymode | keymode name (default) | Set keymode |
+| switch_keyboard_layout | - | Switch keyboard layout |
 | setoption | key,value | Set config option temporarily without change config file|
 | disable_monitor | monitor_name | shutdown monitor |
 | enable_monitor | monitor_name | open monitor |
@@ -698,6 +699,7 @@ gesturebind=none,down,4,toggleovervie
 | `xkb_rules_options` | string | - | Additional options (e.g., `ctrl:nocaps`, `compose:prsc`) to enable specific features or further customize behavior. |
 
 - example
+you can use `switch_keyboard_layout` to switch layout.
 ```conf
 xkb_rules_layout=us,us
 xkb_rules_variant=dvorak,
