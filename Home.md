@@ -688,8 +688,6 @@ gesturebind=none,down,4,toggleovervie
 ```
 
 ## Keyboard layout and IME
-- need restart mango to apply.
-
 | Setting | Type | Default | Description |
 |---------|------|---------|-------------|
 | `xkb_rules_rules` | string | - | Specifies the name of XKB keyboard mapping rules (e.g., `evdev` or `base`). Usually auto-detected by the system and rarely needs manual configuration. |
