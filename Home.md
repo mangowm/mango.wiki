@@ -21,7 +21,7 @@
 - [Env setting](#env-setting)
 - [Exec setting](#exec-setting)
 - [Key Bindings](#key-bindings)
-  - [foramt](#foramt)
+  - [format](#format)
   - [Key mode](#key-mode)
   - [Available Commands](#available-commands)
 - [Reload Config Bind](#reload-config-bind)
@@ -464,7 +464,7 @@ Here waybar will only run when mango is started for the first time, and reloadso
 
 ## Key Bindings
 
-### foramt
+### format
 The key binding format follows this pattern:
 `bind` will auto convert keysym to keycode for compare.(This means it is compatible with all keyboard layouts, but the matching may not be precise enough.)
 
