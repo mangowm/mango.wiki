@@ -36,6 +36,7 @@
   - [style.css](#stylecss)
 - [Custom animation](#custom-animation)
 - [More Monitor Settings](#more-monitor-settings)
+- [Tearing(Game mode)](#tearinggame-mode)
 - [Screen Scale](#screen-scale)
   - [not use global scale(recommended)](#not-use-global-scalerecommended)
 - [Scratchpad](#scratchpad)
@@ -884,7 +885,22 @@ WLR_DRM_DEVICES=/dev/dri/card1 mango
 WLR_DRM_DEVICES=/dev/dri/card0:/dev/dri/card1 mango
 
 ```
+## Tearing(Game mode)
+|      force_tearing   \allow_tearing           | DISABLED（0）  | ENABLED（1） | FULLSCREEN_ONLY（2） |
+|--------------------|-----------------------------------|----------------------------------|------------------------------------------|
+| UNSPECIFIED  （0）| ❌ Not Allowed                    | ✅ Follows tearing_hint | ✅ Only fullscreen follows tearing_hint |
+| ENABLED   （1）   | ❌ Not Allowed                    | ✅ Allowed  | ✅  Only fullscreen allowed                               |
+| DISABLED   （2）  | ❌ Not Allowed                    | ❌ Not Allowed                   | ❌ Not Allowed                           |
 
+```conf
+allow_tearing=1
+windowrule=force_tearing:1,appid:.*
+```
+```
+# Some graphics cards need to set this  `WLR_DRM_NO_ATOMIC` environment variable before mango starts in order to successfully tear.you can put it in `/etc/environment` and reboot your computer once.
+
+WLR_DRM_NO_ATOMIC=1 mango
+```
 
 ## Screen Scale
 ### not use global scale(recommended)
