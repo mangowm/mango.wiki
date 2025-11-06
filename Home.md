@@ -377,6 +377,8 @@ windowrule=Parameter:Values,Parameter:Values,appid:Values,title:Values
 | `animation_type_open` | string | zoom,slide,fade,none | Set open animation |
 | `animation_type_close` | string | zoom,slide,fade,none | Set close animation |
 | `isnoborder` | integer | 0,1 | Remove window border |
+| `isnoshadow` | integer | 0,1 | not apply shadow|
+| `isnoanimation` | integer | 0,1 | not apply animation|
 | `monitor` | string | Any | Assign to monitor by monitor name |
 | `offsetx` | integer | -100-100 | X offset from center (%) |
 | `offsety` | integer | -100-100 | Y offset from center (%) |
