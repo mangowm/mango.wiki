@@ -470,7 +470,11 @@ The key binding format follows this pattern:
 `bind` will auto convert keysym to keycode for compare.(This means it is compatible with all keyboard layouts, but the matching may not be precise enough.)
 
 ```conf
+# compare keycode
 bind=<MODIFIERS>,<KEY>,<COMMAND>,<PARAMETERS>
+# compare keycode but also apply in screen locked
+bindl=<MODIFIERS>,<KEY>,<COMMAND>,<PARAMETERS>
+# compare keysym
 bindsym=<MODIFIERS>,<KEY>,<COMMAND>,<PARAMETERS>
 ```
 - `<MODIFIERS>`: Comma-separated modifier keys (SUPER,CTRL,ALT,SHIFT,NONE),You can combine the keys with `+`, like `SUPER+CTRL+ALT`
