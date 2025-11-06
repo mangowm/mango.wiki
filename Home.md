@@ -22,6 +22,7 @@
 - [Exec setting](#exec-setting)
 - [Key Bindings](#key-bindings)
   - [format](#format)
+  - [bind flag](#bind-flag)
   - [Key mode](#key-mode)
   - [Available Commands](#available-commands)
 - [Reload Config Bind](#reload-config-bind)
@@ -472,16 +473,23 @@ The key binding format follows this pattern:
 ```conf
 # compare keycode
 bind=<MODIFIERS>,<KEY>,<COMMAND>,<PARAMETERS>
-# compare keycode but also apply in screen locked
-bindl=<MODIFIERS>,<KEY>,<COMMAND>,<PARAMETERS>
-# compare keysym
-bindsym=<MODIFIERS>,<KEY>,<COMMAND>,<PARAMETERS>
 ```
 - `<MODIFIERS>`: Comma-separated modifier keys (SUPER,CTRL,ALT,SHIFT,NONE),You can combine the keys with `+`, like `SUPER+CTRL+ALT`
 
 - `<KEY>`: The key to bind (keyname from `xev` output)
 - `<COMMAND>`: The action to execute
 - `<PARAMETERS>`: Optional parameters for the command
+
+### bind flag
+- `bind[flag]`,flag can be one of the following or their combination.
+  - l : still apply bind when screen is locked
+  - s : use keysym instead of keycode to bind
+  - r : handle release event instead of press event
+
+```conf
+bindl=SUPER,l,quit
+bindls=SUPER,s,quit
+```
 
 The modifier and key can use keycode to replace.
 
