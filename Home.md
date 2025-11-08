@@ -588,7 +588,6 @@ you can use `setkeymode` to set keymode. and use `mmsg -b` to get the current ke
 | resizewin | (width,height) (+10,-10)/(10,10) | Resize window |
 | create_virtual_output | - | create a virutal monitor |
 | destroy_all_virtual_output | - | destroy all virutal monitors|
-| increase_proportion | float number (-1 -> 1)  | change scroller window proportion|
 | toggle_trackpad_enable | - | Toggle trackpad enable(change the default state of global option `disable_trackpad`) |
 | setkeymode | keymode name (default) | Set keymode |
 | switch_keyboard_layout | - | Switch keyboard layout |
