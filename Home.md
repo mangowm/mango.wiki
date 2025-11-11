@@ -48,6 +48,7 @@
 - [screen record or share(obs or wemeet)](#screen-record-or-shareobs-or-wemeet)
 - [clipboard](#clipboard)
 - [file picker(file selector)](#file-pickerfile-selector)
+- [Keyring](#keyring)
 - [some config I suggest.](#some-config-i-suggest)
 - [Question and Answer(High-frequency)](#question-and-answerhigh-frequency)
 
@@ -1051,6 +1052,23 @@ wl-paste --type text --watch cliphist store &
 yay -S xdg-desktop-portal  xdg-desktop-portal-gtk
 ```
 `reboot your computer once to apply`
+
+## Keyring
+- Dependencies
+```bash
+yay -S gnome-keyring
+```
+- create portal config file(~/.config/xdg-desktop-portal/portals.conf)
+```conf
+[preferred]
+default=gtk
+org.freedesktop.impl.portal.ScreenCast=wlr
+org.freedesktop.impl.portal.Screenshot=wlr
+org.freedesktop.impl.portal.Secret=gnome-keyring
+org.freedesktop.impl.portal.Inhibit=none
+```
+
+reboot your computer once to apply.
 
 ## some config I suggest.
 
