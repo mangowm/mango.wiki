@@ -1058,7 +1058,7 @@ yay -S xdg-desktop-portal  xdg-desktop-portal-gtk
 ```bash
 yay -S gnome-keyring
 ```
-- create portal config file(~/.config/xdg-desktop-portal/mango-portals.conf)
+- create portal config file(~/.config/xdg-desktop-portal/portals.conf)
 ```conf
 [preferred]
 default=gtk
