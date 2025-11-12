@@ -181,6 +181,8 @@ When you are in overview mode, you can use the right mouse button to close a win
 | `xwayland_persistence` | integer | 1 | (0 or 1) Enable xwayland persistence (needs a relogin to take effect) |
 | `syncobj_enable` | integer | 0 | (0 or 1) Enable drm_syncobj (needs a relogin to take effect) |
 | `adaptive_sync` | integer | 0 | (0 or 1) Enable variable refresh rate(vrr) |
+| `allow_shortcuts_inhibit` | 1 | (0 or 1) Allow shortcuts to be inhibited by clients |
+| `allow_tearing` | 0 | (0 or 1 or 2) Allow tearing,refer to [tearing](#tearinggame-mode) |
 | `axis_bind_apply_timeout` | integer | 100 | Detect the intervals of consecutive scroll for axisbind |
 | `focus_on_activate` | integer | 1 | (0 or 1) Focus window when window send activate event (0-disable, 1-enable) |
 | `inhibit_regardless_of_visibility` | integer | 0 | (0 or 1) Invisible clients can also trigger idle inhibit |
@@ -407,6 +409,8 @@ windowrule=Parameter:Values,Parameter:Values,appid:Values,title:Values
 | `noblur` | integer | 0,1 | Window does not have blur effect |
 | `allow_csd` | integer | 0,1 | Allow client side decoration |
 | `force_tile_state` | integer | 0,1 | Force set window to tile state |
+| `force_tearing` | integer | 0,1 | Set window to tearing state,refer to [tearing](#tearinggame-mode) |
+| `allow_shortcuts_inhibit` | integer | 0,1 (default 1) | Allow shortcuts to be inhibited by clients |
 
 
 ```conf
