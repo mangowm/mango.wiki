@@ -378,6 +378,7 @@ windowrule=Parameter:Values,Parameter:Values,appid:Values,title:Values
 | `isfloating` | integer | 0,1 | Force floating state |
 | `isfullscreen` | integer | 0,1 | Force fullscreen state |
 | `scroller_proportion` | float | 0.1-1.0 | Set scroller proportion |
+| `scroller_proportion_single` | float | 0.1-1.0 | Set scroller auto adjust proportion when it is single window |
 | `animation_type_open` | string | zoom,slide,fade,none | Set open animation |
 | `animation_type_close` | string | zoom,slide,fade,none | Set close animation |
 | `isnoborder` | integer | 0,1 | Remove window border |
