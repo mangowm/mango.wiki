@@ -566,7 +566,6 @@ you can use `setkeymode` to set keymode. and use `mmsg -b` to get the current ke
 | switch_proportion_preset | - | Cycle proportion presets of scroller window |
 | incnmaster | +1/-1 | Adjust master window count |
 | setmfact | +/-value (+10)/(-10) | Adjust master area factor |
-| setsmfact | +/-value (+10)/(-10) | Adjust spiral/dwindle factor |
 | zoom | - | exchange with master window |
 | setlayout | layout_name (scroller) | Set specific layout |
 | switch_layout | - | Cycle through layouts |
