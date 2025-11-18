@@ -195,8 +195,8 @@ When you are in overview mode, you can use the right mouse button to close a win
 | `view_current_to_back` | integer | 1 |(0 or 1)  View current tag will auto back to prev view tag |
 | `enable_floating_snap` | integer | 0 |(0 or 1) Enable floating window snap |
 | `snap_distance` | integer | 30 |(0 - 9999) The max distance to trigger  floating window snap |
-| `cursor_size` | integer | 24 |(0 - 9999) Set cursor size (need relogin to apply) |
-| `cursor_theme` | string | - | Set cursor theme (needs a relogin to apply) |
+| `cursor_size` | integer | 24 |(0 - 9999) Set cursor size |
+| `cursor_theme` | string | - | Set cursor theme |
 | `no_border_when_single` | interger | 0 | Don't render border when the window is alone in the tag |
 | `cursor_hide_timeout` | interger(sec) | 0 | 0 -9999 (0 meas disable hide cursor)| Hide cursor when timeout|
 | `drag_tile_to_tile` |  interger | 0 | (0 or 1) If the dragged window is a tiled window, it will retile when the drag ends|
