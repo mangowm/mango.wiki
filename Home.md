@@ -1,5 +1,6 @@
 - [Config path](#config-path)
   - [using the default config path](#using-the-default-config-path)
+  - [sub config](#sub-config)
   - [custom config path](#custom-config-path)
 - [Window Effects Configuration](#window-effects-configuration)
 - [Animation Configuration](#animation-configuration)
@@ -69,9 +70,23 @@ touch ~/.config/mango/autostart.sh
 chmod +x ~/.config/mango/autostart.sh
 ```
 
+### sub config
+you can use `source` keyword to include other config file.
+```conf
+# absolute path
+source=~/.config/mango/bind.conf
+# relative path
+source=./bind.conf
+```
+
 ### custom config path
 you can use `MANGOCONFIG` env to set the config-folder-path and the autostart-folder-patch
-like `MANGOCONFIG=/home/xxx/mango`
+for example, start mango with `MANGOCONFIG` env
+```bash
+# config path is /home/xxx/config.conf
+# autostart path is /home/xxx/autostart.sh
+MANGOCONFIG=/home/xxx/ mango
+```
 
 ## Window Effects Configuration
 - `blur` Has a relatively high impact on computer performance. If your computer's hardware is lacking, it is not recommended to enable it.
