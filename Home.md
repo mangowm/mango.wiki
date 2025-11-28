@@ -409,7 +409,7 @@ windowrule=Parameter:Values,Parameter:Values,appid:Values,title:Values
 | `globalkeybinding` | string | [mod scombination][-][key] | Global keybinding (only works for wayland apps) |
 | `isopensilent` | integer | 0,1 | Open without focus |
 | `istagsilent` | integer | 0,1 | Dont focus if client is not in current view tag |
-| `isglobal` | integer | 0,1 | Open as global winodw|
+| `isglobal` | integer | 0,1 | Open as global window|
 | `isoverlay` | integer | 0,1 | Make it always in top layer|
 | `ignore_maximize` | integer | 0,1 (default 1) | Don't handle maximize request from client |
 | `ignore_minimize` | integer | 0,1  (default 1) | Don't handle minimize request from client |
