@@ -897,16 +897,25 @@ or you can just choose a curve at [easings.net](https://easings.net).
 ```bash
 yay -S wlr-randr
 ```
-- you can use `wlr-dpms` to toggle monitor off or on.
+- you can use `wlr-dpms` to toggle monitor power off or on.
 ```bash
 yay -S wlr-dpms
 ```
 
-- you can also use mmsg to trun on/off monitor
+- you can also use mmsg to trun on/off monitor power.
 ```bash
 mmsg -d enable_monitor,eDP-1
 mmsg -d disable_monitor,eDP-1
 mmsg -d toggle_monitor,eDP-1
+```
+
+- you can also use `wlr-randr` to remove monitor or enable monitor.
+```bash
+# remove monitor
+wlr-randr --output eDP-1 --off
+
+# enable monitor
+wlr-randr --output eDP-1 --on
 ```
 
 - It cannot be displayed correctly or just shows a black screen,you can try to use
