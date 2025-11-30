@@ -196,8 +196,8 @@ When you are in overview mode, you can use the right mouse button to close a win
 | `xwayland_persistence` | integer | 1 | (0 or 1) Enable xwayland persistence (needs a relogin to take effect) |
 | `syncobj_enable` | integer | 0 | (0 or 1) Enable drm_syncobj (needs a relogin to take effect) |
 | `adaptive_sync` | integer | 0 | (0 or 1) Enable variable refresh rate(vrr) |
-| `allow_shortcuts_inhibit` | 1 | (0 or 1) Allow shortcuts to be inhibited by clients |
-| `allow_tearing` | 0 | (0 or 1 or 2) Allow tearing,refer to [tearing](#tearinggame-mode) |
+| `allow_shortcuts_inhibit`| integer | 1 | (0 or 1) Allow shortcuts to be inhibited by clients |
+| `allow_tearing`| integer | 0 | (0 or 1 or 2) Allow tearing,refer to [tearing](#tearinggame-mode) |
 | `allow_lock_transparent`| integer | 0 | (0 or 1) Enable transparent lock screen |
 | `axis_bind_apply_timeout` | integer | 100 | Detect the intervals of consecutive scroll for axisbind |
 | `focus_on_activate` | integer | 1 | (0 or 1) Focus window when window send activate event (0-disable, 1-enable) |
