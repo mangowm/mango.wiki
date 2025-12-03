@@ -78,7 +78,7 @@ source=./bind.conf
 
 ### custom config path
 ```bash
-mango -c your_path
+mango -c your_config_file_path
 ```
 
 ## Run app in startup
