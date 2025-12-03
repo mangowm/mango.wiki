@@ -585,7 +585,7 @@ you can use `setkeymode` to set keymode. and use `mmsg -b` to get the current ke
 | zoom | - | exchange with master window |
 | setlayout | layout_name (scroller) | Set specific layout |
 | switch_layout | - | Cycle through layouts |
-| view                     | tag_number: [-1,0,1-9] [, synctag(0,1)] | View specific tag (0=view all tags, -1=view previous tagset); synctag:tag action syncs to all monitors (0=no,1=yes) |
+| view | tag_number: [-1,0,1-9] or mask ("1\|3\|5") [, synctag(0,1)] | View specific tags (0=view all tags, -1=view previous tagset; mask format allows selecting multiple tags); synctag:tag action syncs to all monitors (0=no,1=yes) |
 | viewtoleft               | [synctag(0,1)]                          | View tag to the left; synctag:tag action syncs to all monitors (0=no,1=yes)                                        |
 | viewtoright              | [synctag(0,1)]                          | View tag to the right; synctag:tag action syncs to all monitors (0=no,1=yes)                                       |
 | viewtoleft_have_client   | [synctag(0,1)]                          | View left tag and focus client if present; synctag:tag action syncs to all monitors (0=no,1=yes)                   |
