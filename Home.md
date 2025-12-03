@@ -2,6 +2,7 @@
   - [using the default config path](#using-the-default-config-path)
   - [sub config](#sub-config)
   - [custom config path](#custom-config-path)
+- [Run app in startup](#run-app-in-startup)
 - [Window Effects Configuration](#window-effects-configuration)
 - [Animation Configuration](#animation-configuration)
 - [Scroller Layout Settings](#scroller-layout-settings)
@@ -60,14 +61,10 @@
 
 - the default config path is `~/.config/mango/config.conf`
 
-- the default autostart path is `~/.config/mango/autostart.sh`
-
 - the fallback config path is in `/etc/mango/config.conf`, you can find the default config here
 
 ```sh
 cp /etc/mango/config.conf ~/.config/mango/config.conf
-touch ~/.config/mango/autostart.sh
-chmod +x ~/.config/mango/autostart.sh
 ```
 
 ### sub config
@@ -80,12 +77,17 @@ source=./bind.conf
 ```
 
 ### custom config path
-you can use `MANGOCONFIG` env to set the config-folder-path and the autostart-folder-patch
-for example, start mango with `MANGOCONFIG` env
 ```bash
-# config path is /home/xxx/config.conf
-# autostart path is /home/xxx/autostart.sh
-MANGOCONFIG=/home/xxx/ mango
+mango -c your_path
+```
+
+## Run app in startup
+```conf
+# only run once when start mango
+exec-once=swaybg -i xxx.png
+# run every time after reload config
+exec=bash reloadsomething.sh
+
 ```
 
 ## Window Effects Configuration
