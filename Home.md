@@ -940,7 +940,7 @@ WLR_DRM_DEVICES=/dev/dri/card0:/dev/dri/card1 mango
 
 ```conf
 allow_tearing=1
-windowrule=force_tearing:1,appid:.*
+windowrule=force_tearing:1,title:vkcube
 ```
 ```
 # Some graphics cards need to set this  `WLR_DRM_NO_ATOMIC` environment variable before mango starts in order to successfully tear.you can put it in `/etc/environment` and reboot your computer once.
