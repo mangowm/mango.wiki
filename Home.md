@@ -219,6 +219,7 @@ When you are in overview mode, you can use the right mouse button to close a win
 | `cursor_hide_timeout` | interger(sec) | 0 | 0 -9999 (0 meas disable hide cursor)| Hide cursor when timeout|
 | `drag_tile_to_tile` |  interger | 0 | (0 or 1) If the dragged window is a tiled window, it will retile when the drag ends|
 | `single_scratchpad` | interger | 1 | only show one out of named scratchpads or the normal scratchpad |
+| `circle_layout` | string | - |(tile,grid,scroller),limit the layout when use `switch_layout` to switch|
 
 ## Keyboard Settings
 | Setting | Type | Default | Description |
