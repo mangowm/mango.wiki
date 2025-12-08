@@ -607,7 +607,7 @@ you can use `setkeymode` to set keymode. and use `mmsg -b` to get the current ke
 | togglegaps | - | Toggle gaps |
 | smartmovewin | left/right/up/down | Move float window by auto distance |
 | smartresizewin | left/right/up/down | Resize float window by auto size |
-| centerwin | - | Move window to center |
+| centerwin | - | Move window to center(floating or scroll) |
 | movewin | (x,y) (+10,-10)/(10,10) | Move float window |
 | resizewin | (width,height) (+10,-10)/(10,10) | Resize window |
 | create_virtual_output | - | create a virutal monitor |
