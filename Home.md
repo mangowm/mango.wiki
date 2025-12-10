@@ -513,6 +513,7 @@ bind=<MODIFIERS>,<KEY>,<COMMAND>,<PARAMETERS>
   - l : still apply bind when screen is locked
   - s : use keysym instead of keycode to bind
   - r : handle release event instead of press event
+  - p : pass key event to client
 
 ```conf
 bindl=SUPER,l,quit
