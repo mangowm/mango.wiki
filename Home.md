@@ -145,6 +145,8 @@ exec=bash reloadsomething.sh
 | `animation_curve_tag` | string | 0.46,1.0,0.29,1 | Tag animation bezier curve |
 | `animation_curve_close` | string | 0.08,0.92,0,1 | Close animation bezier curve |
 | `animation_curve_focus` | string | 0.46,1.0,0.29,1 | Focus change(opacity transition) animation bezier curve |
+| `animation_curve_opafadein` | string | 0.46,1.0,0.29,1 | Open opacity animation bezier curve |
+| `animation_curve_opafadeout` | string | 0.5,0.5,0.5,0.5 | Close opacity animation bezier curve |
 
 ## Scroller Layout Settings
 
