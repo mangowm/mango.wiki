@@ -327,6 +327,7 @@ tagrule=id:Values,monitor_name:eDP-1,Parameter:Values,Parameter:Values
   - vertical_grid
   - vertical_spiral
   - vertical_deck
+  - tgmix
 
 | Parameter | Type | Values | Description |
 |-----------|------|--------|-------------|

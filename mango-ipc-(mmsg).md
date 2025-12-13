@@ -51,6 +51,12 @@ Supported layouts:
 - "VS" → verticla scroller
 - "VT" → verticla tile
 - "CT" → center tile
+- "VK" → verticla deck
+- "TG" → tile grid mix layout
+
+```bash
+mmsg -l "T" # switch to tile layout
+```
 
 ```bash
 mmsg -l "S" # switch to scroller layout
