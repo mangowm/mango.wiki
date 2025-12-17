@@ -448,7 +448,10 @@ windowrule=isopensilent:1,appid:com.obsproject.Studio
 
 If you use xwayland, don't set any display to negative coordinates, as this will cause the click event to be abnormal, refer to this
 [xwayland issue](https://gitlab.freedesktop.org/xorg/xserver/-/issues/899)
- 
+
+> Notice:
+> the layout set in tagrule has higher priority than the layout set in monitorrule.
+> when layout is set in tagrule, the layout set in monitorrule will be ignored.
 
 | Parameter | Format | Example | Description |
 |-----------|--------|---------|-------------|
