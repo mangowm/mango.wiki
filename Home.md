@@ -204,6 +204,7 @@ When you are in overview mode, you can use the right mouse button to close a win
 | `allow_tearing`| integer | 0 | (0 or 1 or 2) Allow tearing,refer to [tearing](#tearinggame-mode) |
 | `allow_lock_transparent`| integer | 0 | (0 or 1) Enable transparent lock screen |
 | `axis_bind_apply_timeout` | integer | 100 | Detect the intervals of consecutive scroll for axisbind |
+| `axis_scroll_factor` | float | 1.0 | (0.1-10.0)Scroll factor for axis scroll speed |
 | `focus_on_activate` | integer | 1 | (0 or 1) Focus window when window send activate event (0-disable, 1-enable) |
 | `idleinhibit_ignore_visible` | integer | 0 | (0 or 1) Invisible clients can also trigger idle inhibit |
 | `sloppyfocus` | integer | 1 | (0 or 1) Focus follow mouse move |
