@@ -205,7 +205,7 @@ When you are in overview mode, you can use the right mouse button to close a win
 | `allow_lock_transparent`| integer | 0 | (0 or 1) Enable transparent lock screen |
 | `axis_bind_apply_timeout` | integer | 100 | Detect the intervals of consecutive scroll for axisbind |
 | `focus_on_activate` | integer | 1 | (0 or 1) Focus window when window send activate event (0-disable, 1-enable) |
-| `inhibit_regardless_of_visibility` | integer | 0 | (0 or 1) Invisible clients can also trigger idle inhibit |
+| `idleinhibit_ignore_visible` | integer | 0 | (0 or 1) Invisible clients can also trigger idle inhibit |
 | `sloppyfocus` | integer | 1 | (0 or 1) Focus follow mouse move |
 | `warpcursor` | integer | 1 | (0 or 1) Cursor warping when focus change|
 | `focus_cross_monitor` | integer | 0 | (0 or 1) Focus across monitors |
