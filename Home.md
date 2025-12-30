@@ -190,8 +190,11 @@ exec=bash reloadsomething.sh
 
 ### Notice
 
-When you are in overview mode, you can use the right mouse button to close a window, and the left mouse button to jump to a window.
-
+When you are in overview mode, you can use the right mouse button to close a window, and the left mouse button to jump to a window.(by the following config)
+```conf
+mousebind=NONE,btn_left,toggleoverview,1
+mousebind=NONE,btn_right,killclient,0
+```
 
 ## Miscellaneous Settings
 
@@ -604,6 +607,7 @@ you can use `setkeymode` to set keymode. and use `mmsg -b` to get the current ke
 | viewtoright_have_client  | [synctag(0,1)]                          | View right tag and focus client if present; synctag:tag action syncs to all monitors (0=no,1=yes)                  |
 | viewcrossmon | tag_number,monitor_name  | view to specified tag of the specified monitor |
 | tag                      | tag_number: [1-9] [, synctag(0,1)]      | Move window to specified tag; synctag:tag action syncs to all monitors (0=no,1=yes)                                |
+| tagsilent             | tag_number: [1-9]     | Move window to specified tag but dont focus to it |
 | tagtoleft                | [synctag(0,1)]                          | Move window to left tag; synctag:tag action syncs to all monitors (0=no,1=yes)                                     |
 | tagtoright               | [synctag(0,1)]                          | Move window to right tag; synctag:tag action syncs to all monitors (0=no,1=yes)                                    |
 | tagcrossmon | tag_number,monitor_name  | Move window to specified tag of the specified monitor |
