@@ -412,8 +412,8 @@ windowrule=Parameter:Values,Parameter:Values,appid:Values,title:Values
 | `isnoradius` | integer | 0,1 | not apply corner radius|
 | `isnoanimation` | integer | 0,1 | not apply animation|
 | `monitor` | string | Any | Assign to monitor by monitor name |
-| `offsetx` | integer | -100-100 | X offset from center (%) |
-| `offsety` | integer | -100-100 | Y offset from center (%) |
+| `offsetx` | integer | -999-999 | X offset from center (%),100 is the edge of screen with outer gap |
+| `offsety` | integer | -999-999 | Y offset from center (%),100 is the edge of screen with outer gap |
 | `width` | integer | 0-9999 | Window width when it becomes a floating window |
 | `height` | integer | 0-9999 | Window height when it becomes a floating window |
 | `isterm` | integer | 0,1 | A new gui window will replace the isterm window when it is opened |
