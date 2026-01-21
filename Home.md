@@ -212,6 +212,8 @@ mousebind=NONE,btn_right,killclient,0
 | `idleinhibit_ignore_visible` | integer | 0 | (0 or 1) Invisible clients can also trigger idle inhibit |
 | `sloppyfocus` | integer | 1 | (0 or 1) Focus follow mouse move |
 | `warpcursor` | integer | 1 | (0 or 1) Cursor warping when focus change|
+| `drag_corner` | integer | 3 |(0-4) direction of the corner when drag floating window<br> 0: top-left<br>1: top-right<br>2: bottom-left<br>3: bottom-right<br>4: closest-corner |
+| `drag_warp_cursor` | integer | 1 | (0 or 1) Cursor warp to corner when drag floating window |
 | `focus_cross_monitor` | integer | 0 | (0 or 1) Focus across monitors |
 | `exchange_cross_monitor` | integer | 0 | (0 or 1) exchange two clients across monitors |
 | `scratchpad_cross_monitor` | integer | 0 | (0 or 1) all monitors have the same scratchpad |
