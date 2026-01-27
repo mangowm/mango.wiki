@@ -315,11 +315,6 @@ mousebind=NONE,btn_right,killclient,0
 - If only `id` is set, the rule is followed when the id matches.
 - If both `id` and `monitor_name` are set, the rule is followed only if both `id` and `monitor_name` match.
 
-Format:
-```conf
-tagrule=id:Values,Parameter:Values,Parameter:Values
-tagrule=id:Values,monitor_name:eDP-1,Parameter:Values,Parameter:Values
-```
 ### support layout_name
   - tile
   - scroller
@@ -342,7 +337,24 @@ tagrule=id:Values,monitor_name:eDP-1,Parameter:Values,Parameter:Values
 | `layout_name` | string | layout name | Layout name to set |
 | `no_render_border` | integer | 0 or 1 | diable render border |
 | `no_hide` | integer | 0,1 | not hide even if the tag is empty |
+| `nmaster` | integer | 0,99 | number of master window |
+| `mfact` | integer | 0.1,0.9 | master area factor |
 
+Format:
+```conf
+tagrule=id:Values,Parameter:Values,Parameter:Values
+tagrule=id:Values,monitor_name:eDP-1,Parameter:Values,Parameter:Values
+```
+Example:
+```conf
+tagrule=id:1,layout_name:scroller
+tagrule=id:2,layout_name:scroller
+
+
+#limit to specific monitor
+tagrule=id:1,monitor_name:eDP-1,layout_name:scroller
+tagrule=id:2,monitor_name:eDP-1,layout_name:scroller
+```
 
 ### example
 - persistent tag(1-4)
