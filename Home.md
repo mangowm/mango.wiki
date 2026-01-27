@@ -182,8 +182,9 @@ exec=bash reloadsomething.sh
 
 | Setting | Type | Default | Description |
 |---------|------|---------|-------------|
-| `hotarea_size` | integer | 10 | Hot area size in pixels |
 | `enable_hotarea` | integer | 1 | Enable hot areas (0-disable, 1-enable) |
+| `hotarea_size` | integer | 10 | Hot area size in pixels |
+| `hotarea_corner` | integer | 2 |(0-3) hotarea corner<br> 0: top-left<br>1: top-right<br>2: bottom-left<br>3: bottom-right<br>|
 | `ov_tab_mode` | integer | 0 | Overview tab mode (0-disable, 1-enable) |
 | `overviewgappi` | integer | 5 | Inner gap in overview mode |
 | `overviewgappo` | integer | 30 | Outer gap in overview mode |
