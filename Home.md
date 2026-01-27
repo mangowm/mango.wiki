@@ -14,16 +14,21 @@
 - [Keyboard Settings](#keyboard-settings)
 - [Trackpad Settings \& Mouse Settings](#trackpad-settings--mouse-settings)
 - [Appearance Settings](#appearance-settings)
-- [Tag Rules](#tag-rules)
-  - [support layout\_name](#support-layout_name)
+- [Monitor Rules](#monitor-rules)
+  - [format](#format)
+  - [support option](#support-option)
   - [example](#example)
+- [Tag Rules](#tag-rules)
+  - [format](#format-1)
+  - [support layout\_name](#support-layout_name)
+  - [support option](#support-option-1)
+  - [example](#example-1)
 - [Layer Rules](#layer-rules)
 - [Window Rules](#window-rules)
-- [Monitor Rules](#monitor-rules)
 - [Env setting](#env-setting)
 - [Exec setting](#exec-setting)
 - [Key Bindings](#key-bindings)
-  - [format](#format)
+  - [format](#format-2)
   - [bind flag](#bind-flag)
   - [Key mode](#key-mode)
   - [Available Commands](#available-commands)
@@ -310,11 +315,65 @@ mousebind=NONE,btn_right,killclient,0
 | `globalcolor` | hex | 0xb153a7ff | Global window color |
 | `overlaycolor` | hex | 0x14a57cff | Overlay window color |
 
+
+
+## Monitor Rules
+- notice
+
+If you use xwayland, don't set any display to negative coordinates, as this will cause the click event to be abnormal, refer to this
+[xwayland issue](https://gitlab.freedesktop.org/xorg/xserver/-/issues/899)
+
+> Notice:
+> the layout set in tagrule has higher priority than the layout set in monitorrule.
+> when layout is set in tagrule, the layout set in monitorrule will be ignored.
+
+### format
+```
+monitorrule=name:Values,Parameter:Values,Parameter:Values
+```
+
+### support option
+| Parameter | Type | Values | Description |
+|-----------|------|--------|-------------|
+| `name` | string | Any | Match by monitor name |
+| `width` | integer | 0-9999 | monitor width |
+| `height` | integer | 0-9999 | monitor height |
+| `refresh` | float | 0.001-9999.0 | monitor refresh rate |
+| `x` | integer | 0-99999 | x position |
+| `y` | integer | 0-99999 | y position |
+| `scale` | float | 0.01-100.0 | monitor scale |
+| `vrr` | integer | 0,1 | enable variable refresh rate | 
+| `rr` | integer | 0-7 | monitor transform |
+
+Transform values:
+- 0: No transform
+- 1: 90° counter-clockwise
+- 2: 180° counter-clockwise
+- 3: 270° counter-clockwise
+- 4: 180° vertical flip
+- 5: Flip + 90° counter-clockwise
+- 6: Flip + 180° counter-clockwise
+- 7: Flip + 270° counter-clockwise
+
+### example
+```conf
+monitorrule=name:eDP-1,width:1920,height:1080,refresh:60,x:0,y:10
+monitorrule=name:HEADLESS-.*,width:1920,height:1080,refresh:60,x:1926,y:0,scale:1,rr:0,vrr:0
+```
+
+
+
+
 ## Tag Rules
 - you can set all parameters in one line
 - If only `id` is set, the rule is followed when the id matches.
 - If both `id` and `monitor_name` are set, the rule is followed only if both `id` and `monitor_name` match.
 
+### format
+```conf
+tagrule=id:Values,Parameter:Values,Parameter:Values
+tagrule=id:Values,monitor_name:eDP-1,Parameter:Values,Parameter:Values
+```
 ### support layout_name
   - tile
   - scroller
@@ -330,6 +389,7 @@ mousebind=NONE,btn_right,killclient,0
   - vertical_deck
   - tgmix
 
+### support option
 | Parameter | Type | Values | Description |
 |-----------|------|--------|-------------|
 | `id` | integer | 0-9 | Match by tags id,0 means ~0 tag |
@@ -340,30 +400,24 @@ mousebind=NONE,btn_right,killclient,0
 | `nmaster` | integer | 0,99 | number of master window |
 | `mfact` | integer | 0.1,0.9 | master area factor |
 
-Format:
-```conf
-tagrule=id:Values,Parameter:Values,Parameter:Values
-tagrule=id:Values,monitor_name:eDP-1,Parameter:Values,Parameter:Values
-```
-Example:
+### example
+- set layout
 ```conf
 tagrule=id:1,layout_name:scroller
 tagrule=id:2,layout_name:scroller
-
 
 #limit to specific monitor
 tagrule=id:1,monitor_name:eDP-1,layout_name:scroller
 tagrule=id:2,monitor_name:eDP-1,layout_name:scroller
 ```
 
-### example
 - persistent tag(1-4)
 maomao config:
 ```conf
-tagrule=id:1,no_hide:1
-tagrule=id:2,no_hide:1
-tagrule=id:3,monitor_name:eDP-1,no_hide:1
-tagrule=id:4,monitor_name:eDP-1,no_hide:1
+tagrule=id:1,no_hide:1,layout_name:scroller
+tagrule=id:2,no_hide:1,layout_name:scroller
+tagrule=id:3,monitor_name:eDP-1,no_hide:1,layout_name:scroller
+tagrule=id:4,monitor_name:eDP-1,no_hide:1,layout_name:scroller
 ```
 waybar config:
 ```json
@@ -461,37 +515,6 @@ windowrule=globalkeybinding:ctrl+alt-o,appid:com.obsproject.Studio
 windowrule=globalkeybinding:ctrl+alt-n,appid:com.obsproject.Studio
 windowrule=isopensilent:1,appid:com.obsproject.Studio
 ```
-
-## Monitor Rules
-- notice
-
-If you use xwayland, don't set any display to negative coordinates, as this will cause the click event to be abnormal, refer to this
-[xwayland issue](https://gitlab.freedesktop.org/xorg/xserver/-/issues/899)
-
-> Notice:
-> the layout set in tagrule has higher priority than the layout set in monitorrule.
-> when layout is set in tagrule, the layout set in monitorrule will be ignored.
-
-| Parameter | Format | Example | Description |
-|-----------|--------|---------|-------------|
-| `monitorrule` | name,mfact,nmaster,layout,transform,scale,x,y,width,height,refreshrate | eDP-1,0.55,1,tile,0,1,0,0,1920,1080,60 | Configure monitor properties |
-
-Transform values:
-- 0: No transform
-- 1: 90° counter-clockwise
-- 2: 180° counter-clockwise
-- 3: 270° counter-clockwise
-- 4: 180° vertical flip
-- 5: Flip + 90° counter-clockwise
-- 6: Flip + 180° counter-clockwise
-- 7: Flip + 270° counter-clockwise
-
-- example
-```conf
-monitorrule=eDP-1,0.55,1,tile,0,1,0,0,1920,1080,60
-monitorrule=HDMI-A-1,0.55,1,tile,0,1,1925,0,2560,1440,144
-```
-
 ## Env setting
 - will reset every time after config reload
 ```conf
