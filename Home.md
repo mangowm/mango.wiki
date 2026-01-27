@@ -207,7 +207,6 @@ mousebind=NONE,btn_right,killclient,0
 |---------|------|---------|-------------|
 | `xwayland_persistence` | integer | 1 | (0 or 1) Enable xwayland persistence (needs a relogin to take effect) |
 | `syncobj_enable` | integer | 0 | (0 or 1) Enable drm_syncobj (needs a relogin to take effect) |
-| `adaptive_sync` | integer | 0 | (0 or 1) Enable variable refresh rate(vrr) |
 | `allow_shortcuts_inhibit`| integer | 1 | (0 or 1) Allow shortcuts to be inhibited by clients |
 | `allow_tearing`| integer | 0 | (0 or 1 or 2) Allow tearing,refer to [tearing](#tearinggame-mode) |
 | `allow_lock_transparent`| integer | 0 | (0 or 1) Enable transparent lock screen |
@@ -1228,7 +1227,7 @@ env=QT_WAYLAND_FORCE_DPI,140
 
 
 - Some of my games are lagging or freezing
-> try set `syncobj_enable` to `1` to enable syncobj and set `adaptive_sync` to `1` to enable variable refresh rate.
+> try set `syncobj_enable` to `1` to enable syncobj.
 
 - Some of my games have very high latency
 > try enable tearing, refer to [tearing](#tearinggame-mode)
