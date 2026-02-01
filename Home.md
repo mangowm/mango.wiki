@@ -44,6 +44,7 @@
   - [style.css](#stylecss)
 - [Custom animation](#custom-animation)
 - [More Monitor Settings](#more-monitor-settings)
+- [Gpu compatibility](#gpu-compatibility)
 - [Tearing(Game mode)](#tearinggame-mode)
 - [Screen Scale](#screen-scale)
   - [not use global scale(recommended)](#not-use-global-scalerecommended)
@@ -969,6 +970,7 @@ wlr-randr --output eDP-1 --off
 wlr-randr --output eDP-1 --on
 ```
 
+## Gpu compatibility
 - It cannot be displayed correctly or just shows a black screen,you can try to use
   another gpu to run mango.
 ```bash
@@ -979,6 +981,13 @@ WLR_DRM_DEVICES=/dev/dri/card1 mango
 WLR_DRM_DEVICES=/dev/dri/card0:/dev/dri/card1 mango
 
 ```
+- There are compatibility issues with some gpu when use `enable_syncobj=1`,it will crash
+when some app like kitty use syncobj.
+you can set `WLR_DRM_NO_ATOMIC` environment variable in /etc/environment and reboot your computer once to apply it.
+```
+WLR_DRM_NO_ATOMIC=1 
+```
+
 ## Tearing(Game mode)
 |      force_tearing   \allow_tearing           | DISABLED（0）  | ENABLED（1） | FULLSCREEN_ONLY（2） |
 |--------------------|-----------------------------------|----------------------------------|------------------------------------------|
