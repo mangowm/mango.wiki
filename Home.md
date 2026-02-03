@@ -1231,9 +1231,5 @@ env=QT_WAYLAND_FORCE_DPI,140
 - How do I arrange tiles with my mouse
  >you can use `drag_tile_to_tile` to enalbe it.
 
-
-- Some of my games are lagging or freezing
-> try set `syncobj_enable` to `1` to enable syncobj.
-
 - Some of my games have very high latency
 > try enable tearing, refer to [tearing](#tearinggame-mode)
