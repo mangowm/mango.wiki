@@ -53,6 +53,7 @@
   - [Named Scratchpad](#named-scratchpad)
 - [Ipc](#ipc)
 - [Virtual Monitor](#virtual-monitor)
+- [screenshot](#screenshot)
 - [screen record or share(obs or wemeet)](#screen-record-or-shareobs-or-wemeet)
 - [clipboard](#clipboard)
 - [file picker(file selector)](#file-pickerfile-selector)
@@ -1101,7 +1102,17 @@ wlr-randr  --output HEADLESS-1 --pos 1921,0  --scale 1 --custom-mode 1920x1080@6
 You can connect to mango's virtual monitor through some tools, allowing other devices to become your extended monitor.
 sucn as .[sunshine](https://github.com/LizardByte/Sunshine) and [moonlight](https://github.com/moonlight-stream/moonlight-android)
 
-
+## screenshot
+- 1. You need to install some dependencies
+```bash
+yay -S grim slurp satty
+```
+- 2. add this to your config file
+```conf
+bind=CTRL+ALT,a,spawn_shell,grim -g "$(slurp)" -t ppm - | satty -f -
+# the rule is to avoid occlusion and ghosting
+layerrule=noanim:1,noblur:1,layer_name:selection
+```
 ## screen record or share(obs or wemeet)
 - 1. You need to install some dependencies
 ```bash
