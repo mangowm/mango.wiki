@@ -30,6 +30,7 @@
 - [Key Bindings](#key-bindings)
   - [format](#format-2)
   - [bind flag](#bind-flag)
+  - [single mod key binding](#single-mod-key-binding)
   - [Key mode](#key-mode)
   - [Available Commands](#available-commands)
 - [Reload Config Bind](#reload-config-bind)
@@ -572,6 +573,16 @@ bind=code:64,code:24,killclient,
 bind=code:64+code:133,code:24,killclient,
 bind=Alt+code:133,code:24,killclient,
 bind=NONE,XF86MonBrightnessUp,spawn,brightnessctl set +5%
+```
+
+### single mod key binding
+- When pressed, mod has not been set yet, so it should be bound to `none`. When released, since it is the mod key itself, mod key is itself.
+
+```conf
+# press trigger
+bind=none,Super_L,spawn,rofi -show run
+# release trigger
+bindr=Super,Super_L,spawn,rofi -show run
 ```
 
 ### Key mode
