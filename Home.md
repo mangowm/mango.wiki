@@ -198,11 +198,7 @@ exec=bash reloadsomething.sh
 
 ### Notice
 
-When you are in overview mode, you can use the right mouse button to close a window, and the left mouse button to jump to a window.(by the following config)
-```conf
-mousebind=NONE,btn_left,toggleoverview,1
-mousebind=NONE,btn_right,killclient,0
-```
+When you are in overview mode, you can use the right mouse button to close a window, and the left mouse button to jump to a window.
 
 ## Miscellaneous Settings
 
