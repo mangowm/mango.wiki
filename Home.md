@@ -326,11 +326,15 @@ If you use xwayland, don't set any display to negative coordinates, as this will
 ```
 monitorrule=name:Values,Parameter:Values,Parameter:Values
 ```
+> If any of the four fields(name,make,model,serial) is set, all of them must match to be considered a match.
 
 ### support option
 | Parameter | Type | Values | Description |
 |-----------|------|--------|-------------|
 | `name` | string | Any | Match by monitor name |
+| `make` | string | Any | Match by monitor make |
+| `model` | string | Any | Match by monitor model |
+| `serial` | string | Any | Match by monitor serial |
 | `width` | integer | 0-9999 | monitor width |
 | `height` | integer | 0-9999 | monitor height |
 | `refresh` | float | 0.001-9999.0 | monitor refresh rate |
@@ -362,7 +366,7 @@ monitorrule=name:HEADLESS-.*,width:1920,height:1080,refresh:60,x:1926,y:0,scale:
 ## Tag Rules
 - you can set all parameters in one line
 - If only `id` is set, the rule is followed when the id matches.
-- If both `id` and `monitor_name` are set, the rule is followed only if both `id` and `monitor_name` match.
+- if `monitor_name`,`monitor_make`,`monitor_model`,`monitor_serial` are set, the rule is followed only if all of them match.
 
 ### format
 ```conf
@@ -389,6 +393,9 @@ tagrule=id:Values,monitor_name:eDP-1,Parameter:Values,Parameter:Values
 |-----------|------|--------|-------------|
 | `id` | integer | 0-9 | Match by tags id,0 means ~0 tag |
 | `monitor_name` | string | monitor name | Match by monitor name |
+| `monitor_make` | string | monitor name | Match by monitor make |
+| `monitor_model` | string | monitor name | Match by monitor model |
+| `monitor_serial` | string | monitor name | Match by monitor serial |
 | `layout_name` | string | layout name | Layout name to set |
 | `no_render_border` | integer | 0 or 1 | diable render border |
 | `no_hide` | integer | 0,1 | not hide even if the tag is empty |
