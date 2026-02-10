@@ -326,7 +326,7 @@ If you use xwayland, don't set any display to negative coordinates, as this will
 ```
 monitorrule=name:Values,Parameter:Values,Parameter:Values
 ```
-> If any of the four fields(name,make,model,serial) is set, all of them must match to be considered a match.
+> If any of the four fields(name,make,model,serial) is set, all of the set one must match to be considered a match.
 
 ### support option
 | Parameter | Type | Values | Description |
@@ -366,7 +366,7 @@ monitorrule=name:HEADLESS-.*,width:1920,height:1080,refresh:60,x:1926,y:0,scale:
 ## Tag Rules
 - you can set all parameters in one line
 - If only `id` is set, the rule is followed when the id matches.
-- if `monitor_name`,`monitor_make`,`monitor_model`,`monitor_serial` are set, the rule is followed only if all of them match.
+- if `monitor_name`,`monitor_make`,`monitor_model`,`monitor_serial` are set, the rule is followed only if all of the set one match.
 
 ### format
 ```conf
