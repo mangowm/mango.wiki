@@ -327,6 +327,7 @@ If you use xwayland, don't set any display to negative coordinates, as this will
 monitorrule=name:Values,Parameter:Values,Parameter:Values
 ```
 > If any of the four fields(name,make,model,serial) is set, all of the set one must match to be considered a match.
+> you can use `wlr-randr` to get the these message above.
 
 ### support option
 | Parameter | Type | Values | Description |
