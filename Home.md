@@ -580,7 +580,10 @@ bind=ALT,code:24,killclient,
 bind=code:64,code:24,killclient,
 bind=code:64+code:133,code:24,killclient,
 bind=Alt+code:133,code:24,killclient,
+# bind key with no modifier
 bind=NONE,XF86MonBrightnessUp,spawn,brightnessctl set +5%
+# bind modifier as key
+bind=alt,shift_l,switch_keyboard_layout
 ```
 
 ### single mod key binding
