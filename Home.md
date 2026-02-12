@@ -496,7 +496,8 @@ windowrule=Parameter:Values,Parameter:Values,appid:Values,title:Values
 | `isoverlay` | integer | 0,1 | Make it always in top layer|
 | `ignore_maximize` | integer | 0,1 (default 1) | Don't handle maximize request from client |
 | `ignore_minimize` | integer | 0,1  (default 1) | Don't handle minimize request from client |
-| `force_maximize` | integer | 0,1  (default 1) | the state of client default to maximized |
+| `force_maximize` | integer | 0,1  (default 0) | the state of client default to maximized |
+| `force_tiled_state` | integer | 0,1  (default 1) | Deceive the window into thinking that itself are tiling, thereby better adhering to the dimensions |
 | `isnosizehint` | integer | 0,1 | Don't use min size and max size for size hints|
 | `isunglobal` | integer | 0,1 | Open as unmanaged global window (for desktop pets or camerawindows) |
 | `isnamedscratchpad` | integer | 0,1 | 0: disable, 1: named scratchpad |
