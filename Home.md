@@ -626,7 +626,7 @@ you can use `setkeymode` to set keymode. and use `mmsg -b` to get the current ke
 | Command | Parameters | Description |
 |---------|------------|-------------|
 | reload_config | - | Reload configuration file |
-| spawn | command | Execute command directly |
+| spawn | command | Execute command directly(Spaces will truncate the command,no support shell syntax) |
 | spawn_shell | command | Execute command in shell|
 | spawn_on_empty | command,tagnumber | Open command on empty tag,if not empty, focus it |
 | quit | - | Quit window manager |
