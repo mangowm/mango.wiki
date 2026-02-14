@@ -474,6 +474,7 @@ windowrule=Parameter:Values,Parameter:Values,appid:Values,title:Values
 | `tags` | integer | 1-9 | Assign to specific tag |
 | `isfloating` | integer | 0,1 | Force floating state |
 | `isfullscreen` | integer | 0,1 | Force fullscreen state |
+| `isfakefullscreen` | integer | 0,1 | Force fakefullscreen state |
 | `scroller_proportion` | float | 0.1-1.0 | Set scroller proportion |
 | `scroller_proportion_single` | float | 0.1-1.0 | Set scroller auto adjust proportion when it is single window |
 | `animation_type_open` | string | zoom,slide,fade,none | Set open animation |
