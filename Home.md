@@ -708,15 +708,13 @@ mousebind=<MODIFIERS>,<BUTTON>,<COMMAND>,<PARAMETERS>
 
 - Notice
  if the MODIFIERS is `NONE` , only middle button will apply in general mode.
-and right and left button with `NONE` MODIFIERS  only work in overview mode.
+and right and left button with `NONE` MODIFIERS is not allowed.
 
 ```conf
 mousebind=SUPER,btn_left,moveresize,curmove
 mousebind=SUPER,btn_right,moveresize,curresize
 mousebind=SUPER+CTRL,btn_right,killclient
 mousebind=NONE,btn_middle,togglemaximizescreen,0
-mousebind=NONE,btn_left,toggleoverview,-1
-mousebind=NONE,btn_right,killclient,0
 ```
 
 ## Axis Bindings
