@@ -164,7 +164,7 @@ exec=bash reloadsomething.sh
 | `scroller_default_proportion` | float | 0.8 | Default scroller proportion for window width |
 | `scroller_focus_center` | integer | 0 | Always make focus window center in screen (0-disable, 1-enable) |
 | `scroller_prefer_center` | integer | 0 | If the last focused window is inside the monitor, don't make the focused window centered, if not , then make the focused window center (0-disable, 1-enable) |
-| `scroller_prefer_overspread` | integer | 1 | If empty areas exists on the screen, scrool to fill them up as much as possible (0-disable, 1-enable) |
+| `scroller_prefer_overspread` | integer | 1 | If empty areas exists on the screen, scroll to fill them up as much as possible (0-disable, 1-enable) |
 | `edge_scroller_pointer_focus` | integer | 1 | if window not completely in the monitor,still focus it by pointer motion (0-disable, 1-enable) |
 | `scroller_ignore_proportion_single` | integer | 1 | not auto adjust the window when there is single window in current tag (0-disable, 1-enable) |
 | `scroller_default_proportion_single` | float | 1.0 | Default proportion of scroller window when there is single window in the current tag|
