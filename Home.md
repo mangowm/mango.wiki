@@ -684,7 +684,7 @@ you can use `setkeymode` to set keymode. and use `mmsg -b` to get the current ke
 | destroy_all_virtual_output | - | destroy all virutal monitors|
 | toggle_trackpad_enable | - | Toggle trackpad enable(change the default state of global option `disable_trackpad`) |
 | setkeymode | keymode name (default) | Set keymode |
-| switch_keyboard_layout | - | Switch keyboard layout |
+| switch_keyboard_layout | Layout index (1-100), unattainable index will trigger circle-switch(such as 0) | Switch keyboard layout |
 | setoption | key,value | Set config option temporarily without change config file|
 | disable_monitor | monitor_name | shutdown monitor |
 | enable_monitor | monitor_name | open monitor |
