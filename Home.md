@@ -1197,9 +1197,6 @@ reboot your computer once to apply.
 
 set +e
 
-# obs
-dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP=wlroots
-
 # notify
 swaync &
 
@@ -1231,7 +1228,6 @@ gsettings set org.gnome.desktop.interface text-scaling-factor 1.4
 ```conf
 # cursor size
 cursor_size=24
-env=XCURSOR_SIZE,24
 
 # fcitx5 im
 env=GTK_IM_MODULE,fcitx
