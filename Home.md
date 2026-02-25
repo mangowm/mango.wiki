@@ -60,6 +60,8 @@
 - [file picker(file selector)](#file-pickerfile-selector)
 - [Keyring](#keyring)
 - [some config I suggest.](#some-config-i-suggest)
+- [Data format](#data-format)
+  - [monitor\_spec](#monitor_spec)
 - [Question and Answer(High-frequency)](#question-and-answerhigh-frequency)
 
 
@@ -662,17 +664,17 @@ you can use `setkeymode` to set keymode. and use `mmsg -b` to get the current ke
 | viewtoright              | [synctag(0,1)]                          | View tag to the right; synctag:tag action syncs to all monitors (0=no,1=yes)                                       |
 | viewtoleft_have_client   | [synctag(0,1)]                          | View left tag and focus client if present; synctag:tag action syncs to all monitors (0=no,1=yes)                   |
 | viewtoright_have_client  | [synctag(0,1)]                          | View right tag and focus client if present; synctag:tag action syncs to all monitors (0=no,1=yes)                  |
-| viewcrossmon | tag_number,monitor_name  | view to specified tag of the specified monitor |
+| viewcrossmon | tag_number,[monitor_spec](#monitor_spec)  | view to specified tag of the specified monitor |
 | tag                      | tag_number: [1-9] [, synctag(0,1)]      | Move window to specified tag; synctag:tag action syncs to all monitors (0=no,1=yes)                                |
 | tagsilent             | tag_number: [1-9]     | Move window to specified tag but dont focus to it |
 | tagtoleft                | [synctag(0,1)]                          | Move window to left tag; synctag:tag action syncs to all monitors (0=no,1=yes)                                     |
 | tagtoright               | [synctag(0,1)]                          | Move window to right tag; synctag:tag action syncs to all monitors (0=no,1=yes)                                    |
-| tagcrossmon | tag_number,monitor_name  | Move window to specified tag of the specified monitor |
+| tagcrossmon | tag_number,[monitor_spec](#monitor_spec)  | Move window to specified tag of the specified monitor |
 | toggletag | tag_number (0-9,0 means all tags) | Toggle tag on window |
 | toggleview | tag_number (1-9) | Toggle tag view |
 | comboview | tag_number (1-9) | view multi tags that is press in the same time |
-| focusmon | left/right/up/down/[monitorName] | Focus monitor,monitorName is monitor name string |
-| tagmon | left/right/up/down/[monitorName],[keeptag] | Move window to monitor, keeptag is 0 or 1 |
+| focusmon | left/right/up/down/[monitor_spec](#monitor_spec)| Focus monitor|
+| tagmon | left/right/up/down/[monitor_spec](#monitor_spec),[keeptag] | Move window to monitor, keeptag is 0 or 1 |
 | incgaps | +/-value (+10)/(-10) | Adjust gap size |
 | togglegaps | - | Toggle gaps |
 | smartmovewin | left/right/up/down | Move float window by auto distance |
@@ -686,9 +688,9 @@ you can use `setkeymode` to set keymode. and use `mmsg -b` to get the current ke
 | setkeymode | keymode name (default) | Set keymode |
 | switch_keyboard_layout | Layout index (1-100), unattainable index will trigger circle-switch(such as 0) | Switch keyboard layout |
 | setoption | key,value | Set config option temporarily without change config file|
-| disable_monitor | monitor_name | shutdown monitor |
-| enable_monitor | monitor_name | open monitor |
-| toggle_monitor | monitor_name | toggle monitor power|
+| disable_monitor | [monitor_spec](#monitor_spec) | shutdown monitor |
+| enable_monitor | [monitor_spec](#monitor_spec) | open monitor |
+| toggle_monitor | [monitor_spec](#monitor_spec) | toggle monitor power|
 
 ## Reload Config Bind
 
@@ -1242,6 +1244,27 @@ env=QT_AUTO_SCREEN_SCALE_FACTOR,1
 env=QT_QPA_PLATFORM,Wayland;xcb
 env=QT_WAYLAND_FORCE_DPI,140
 ```
+## Data format
+### monitor_spec
+- monitor_spec is a string that contains the name,make,model,serial of the monitor.
+- you can use `wlr-randr` to get the these message above.
+- Any field can be missing and there is no order requirement
+- if miss all field, the string will be considered as the name of the monitor,such as `eDP-1`
+
+- Format:
+```
+name:xxx&&make:xxx&&model:xxx&&serial:xxx
+```
+
+- Example:
+```bash
+mmsg -d toggle_monitor,make:Chimei Innolux Corporation&&model:0x15F5
+mmsg -d toggle_monitor,serial:12345678
+# lost all field, fallback to name
+mmsg -d toggle_monitor,eDP-1
+```
+
+
 ## Question and Answer(High-frequency)
 
 - how to use pipe in spawn
