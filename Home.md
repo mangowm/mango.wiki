@@ -515,6 +515,7 @@ windowrule=Parameter:Values,Parameter:Values,appid:Values,title:Values
 | `force_tile_state` | integer | 0,1 | Force set window to tile state |
 | `force_tearing` | integer | 0,1 | Set window to tearing state,refer to [tearing](#tearinggame-mode) |
 | `allow_shortcuts_inhibit` | integer | 0,1 (default 1) | Allow shortcuts to be inhibited by clients |
+| `indleinhibit_when_focus` | integer | 0,1 (default 0) | auto keep inhibit when focus |
 
 
 ```conf
