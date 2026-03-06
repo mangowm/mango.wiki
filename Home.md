@@ -349,7 +349,7 @@ monitorrule=name:Values,Parameter:Values,Parameter:Values
 | `rr` | integer | 0-7 | monitor transform |
 | `custom` | integer | 0,1 | enable custom mode,  | 
 
->Notice: custom mode is not supported on all displayer. Forcing custom mode may cause the monitor to show ablack screen.
+>Notice: custom mode is not supported on all displayer. Forcing custom mode may cause the monitor to show a black screen.
 
 Transform values:
 - 0: No transform
