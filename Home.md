@@ -347,6 +347,9 @@ monitorrule=name:Values,Parameter:Values,Parameter:Values
 | `scale` | float | 0.01-100.0 | monitor scale |
 | `vrr` | integer | 0,1 | enable variable refresh rate | 
 | `rr` | integer | 0-7 | monitor transform |
+| `custom` | integer | 0,1 | enable custom mode,  | 
+
+>Notice: custom mode is not supported on all displayer. Forcing custom mode may cause the monitor to show ablack screen.
 
 Transform values:
 - 0: No transform
