@@ -1145,8 +1145,7 @@ yay -S pipewire pipewire-pulse xdg-desktop-portal-wlr
 ```
 - 2. Put this in your autostart script
 ```bash
-dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP=wlroots
-# The next line of command is not necessary. It is only to avoid some situations where it cannot start automatically
+# The command is not necessary. It is only to avoid some situations where it cannot start automatically
 /usr/lib/xdg-desktop-portal-wlr &
 
 ```
