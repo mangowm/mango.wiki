@@ -235,7 +235,7 @@ When you are in overview mode, you can use the right mouse button to close a win
 | `drag_tile_to_tile` |  interger | 0 | (0 or 1) If the dragged window is a tiled window, it will retile when the drag ends|
 | `single_scratchpad` | interger | 1 | only show one out of named scratchpads or the normal scratchpad |
 | `circle_layout` | string | - |(tile,grid,scroller),limit the layout when use `switch_layout` to switch|
-| `drag_tile_refresh_interval` | float | 16.0 |(1.0-16.0),the interval to refresh drag tile window resize |
+| `drag_tile_refresh_interval` | float | 8.0 |(1.0-16.0),the interval to refresh drag tile window resize |
 | `drag_floating_refresh_interval` | float | 8.0 |(1.0-16.0),the interval to refresh drag floating window resize |
 
 
