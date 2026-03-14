@@ -4,6 +4,18 @@ mangowm is available as a pre-built package on several distributions. Choose you
 
 ---
 
+### AerynOS
+
+mangowm is available in the **AerynOS package repository**.
+
+You can install it using the `moss` package manager:
+
+```bash
+sudo moss install mangowm
+```
+
+---
+
 ### Arch Linux
 
 mangowm is available in the **Arch User Repository (AUR)**.
