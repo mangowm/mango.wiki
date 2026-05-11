@@ -108,7 +108,8 @@ dwindle_drop_simple_split=1
 ---
 
 ## Switching Layouts
-
+| Setting | Default | Description |
+| :--- | :--- | :--- |
 | `circle_layout` | - | A comma-separated list of layouts `switch_layout` cycles through,the value sample:`tile,scroller`. |
 
 You can switch layouts dynamically or set a default for specific tags using [Tag Rules](rules#tag-rules).
