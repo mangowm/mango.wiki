@@ -268,6 +268,7 @@ If your distribution isn't listed above, or you want the latest unreleased chang
 > - `hwdata`
 > - `seatd`
 > - `pcre2`
+> - `pixman`
 > - `xorg-xwayland`
 > - `libxcb`
 
