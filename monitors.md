@@ -158,6 +158,8 @@ Some GPUs have compatibility issues with `syncobj_enable=1` — it may crash app
 ## Power Management
 
 You can control monitor power using the `mmsg` IPC tool.
+> Notice: This command does not remove the monitor, it only turns it off.
+> if you want completely remove monitor, just use `wlr-randr`
 
 ```bash
 # Turn off
@@ -173,13 +175,13 @@ mmsg dispatch toggle_monitor,eDP-1
 You can also use `wlr-randr` for monitor management:
 
 ```bash
-# Turn off monitor
+# remove a monitor
 wlr-randr --output eDP-1 --off
 
-# Turn on monitor
+# add a monitor
 wlr-randr --output eDP-1 --on
 
-# Show all monitors
+# Show all monitors spec
 wlr-randr
 ```
 
