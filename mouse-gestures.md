@@ -2,7 +2,7 @@
 
 Assign actions to mouse button presses with optional modifier keys.
 
-> **Info:** All of the bindings in this page (`mousebind`, `axisbind`, `gesturebind`, `switchbind`) support key modes via `keymode=<name>`, using the exact same rules as `bind`. See [Keys: Key Modes](keys).
+> **Info:** All of the bindings in this page (`mousebind`, `axisbind`, `gesturebind`, `switchbind`) support key modes via `key_mode=<name>`, using the exact same rules as `bind`. See [Keys: Key Modes](keys).
 
 ### Syntax
 
