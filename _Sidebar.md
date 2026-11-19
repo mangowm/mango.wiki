@@ -2,6 +2,7 @@
 
 - [[installation|Installation]]
 - [[quick-start|Quick Start]]
+- [[game-suggestion|Game Suggestion]]
 - [[screenshot|Screenshot]]
 - [[nix-options|Nix Options]]
 - [[ipc|Ipc]]
