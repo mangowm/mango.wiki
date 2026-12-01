@@ -1,39 +1,37 @@
 ## Getting Started
-- [[Home|Introduction]]
-- [[installation|Installation]]
-- [[quick-start|Quick Start]]
+- [[Introduction|Home]]
+- [[Installation|installation]]
+- [[Quick Start|quick-start]]
 
 ## Configuration
+- [[Basic Configuration|configuration-basics]]
+- [[TOML Conversion|configuration-toml]]
+- [[Monitors|configuration-monitors]]
+- [[Input Devices|configuration-input]]
+- [[XDG Portals|configuration-xdg-portals]]
+- [[Miscellaneous|configuration-miscellaneous]]
+
+### Visuals
+- [[Theming|visuals-theming]]
+- [[Status Bar|visuals-status-bar]]
+- [[Window Effects|visuals-effects]]
+- [[Animations|visuals-animations]]
+
+### Window Management
+- [[Layouts|window-management-layouts]]
+- [[Rules|window-management-rules]]
+- [[Overview|window-management-overview]]
+- [[Scratchpad|window-management-scratchpad]]
+
+### Bindings & Input
+- [[Key Bindings|bindings-keys]]
+- [[Mouse & Gestures|bindings-mouse-gestures]]
 
 ## Examples
-- [[game-suggestion|Game Suggestions]]
-- [[screenshot|Screenshots]]
+- [[Game Suggestions|game-suggestion]]
+- [[Screenshots|screenshot]]
 
 ## Reference
-- [[nix-options|Nix Module Options]]
-- [[ipc|IPC]]
-- [[faq|FAQ]]
-
-## Bindings & Input
-- [[bindings-keys|Key Bindings]]
-- [[bindings-mouse-gestures|Mouse & Gestures]]
-
-## Configuration
-- [[configuration-basics|Basic Configuration]]
-- [[configuration-toml|TOML Conversion]]
-- [[configuration-monitors|Monitors]]
-- [[configuration-input|Input Devices]]
-- [[configuration-xdg-portals|XDG Portals]]
-- [[configuration-miscellaneous|Miscellaneous]]
-
-## Visuals
-- [[visuals-theming|Theming]]
-- [[visuals-status-bar|Status Bar]]
-- [[visuals-effects|Window Effects]]
-- [[visuals-animations|Animations]]
-
-## Window Management
-- [[window-management-layouts|Layouts]]
-- [[window-management-rules|Rules]]
-- [[window-management-overview|Overview]]
-- [[window-management-scratchpad|Scratchpad]]
+- [[Nix Module Options|nix-options]]
+- [[IPC|ipc]]
+- [[FAQ|faq]]
